@@ -1,0 +1,19 @@
+Architectures: aarch64
+Codename: stable
+Components: main
+Date: Fri, 11 Dec 2026 03:29:13 +0000
+Label: FluxShell
+Origin: FluxShell
+Suite: stable
+MD5Sum:
+ cbe228909cab58228b1c1096987fb1d2            60056 main/binary-aarch64/Packages
+ cd3785ddb0930391e95c51543922f3e6            24497 main/binary-aarch64/Packages.gz
+SHA1:
+ 5e2300e31e81f2e2a0abe49bc610c09bc60ea030            60056 main/binary-aarch64/Packages
+ a21325de320de24bab1ff2d96f0f6b75f9b8248d            24497 main/binary-aarch64/Packages.gz
+SHA256:
+ 11c53e6f312d6dee08e7c011722b4cc252bb62e11bf01e04ca2272efce08038d            60056 main/binary-aarch64/Packages
+ d7cbb4a8fa92ef838ce339baa935b6349c53e756dba675f3671458fa65e7bb84            24497 main/binary-aarch64/Packages.gz
+SHA512:
+ 8aa27e65b2c000b5eb7197cc74061a6faccaa7debe19376ec8b156a7339f7119eed24565a1bdf53669e421fe37c4656f68e1c11c51380f5ee0a7a8f716a5b587            60056 main/binary-aarch64/Packages
+ 04180c89879f9587cb087afbf931e6b70121f604e4ab90a87a828de6604f298c351fdb79f4ad75038379e103f77a3cc38ec973f490aea982c0eb51ae9cc00c37            24497 main/binary-aarch64/Packages.gz
