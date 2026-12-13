@@ -27,3 +27,5 @@ Package availability varies by snapshot.
 - [Source checksums](https://github.com/FluxShell/fluxshell-releases/releases/download/v0.1.0-alpha.3.4/SOURCE-SHA256SUMS.txt)
 - [License checksums](https://github.com/FluxShell/fluxshell-releases/releases/download/v0.1.0-alpha.3.4/LICENSES-SHA256SUMS.txt)
 - [Build materials checksums](https://github.com/FluxShell/fluxshell-releases/releases/download/v0.1.0-alpha.3.4/BUILD-MATERIALS-SHA256SUMS.txt)
+- [Distribution supplement and build reference](https://github.com/FluxShell/fluxshell-releases/releases/download/v0.1.0-alpha.3.4/FluxShell-Alpha34-DISTRIBUTION-SUPPLEMENT.tar.gz)
+- [Distribution checksums](https://github.com/FluxShell/fluxshell-releases/releases/download/v0.1.0-alpha.3.4/DISTRIBUTION-SHA256SUMS.txt)
