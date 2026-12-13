@@ -14,3 +14,9 @@
 - [Build materials checksums](https://github.com/FluxShell/fluxshell-releases/releases/download/v0.1.0-alpha.3.4/BUILD-MATERIALS-SHA256SUMS.txt)
 - [Distribution supplement and build reference](https://github.com/FluxShell/fluxshell-releases/releases/download/v0.1.0-alpha.3.4/FluxShell-Alpha34-DISTRIBUTION-SUPPLEMENT.tar.gz)
 - [Distribution checksums](https://github.com/FluxShell/fluxshell-releases/releases/download/v0.1.0-alpha.3.4/DISTRIBUTION-SHA256SUMS.txt)
+
+## Repository expansion - 2026-12-13
+
+217 DEB files; 215 stable APT entries. dpkg-perl and dpkg-scanpackages require Clang.
+
+Additional source materials: https://github.com/FluxShell/fluxshell-releases/releases/tag/repository-2026-12-13
