@@ -2502,6 +2502,22 @@ SHA256: dc3282cba0f6f8ef0d24974106217c7ac758333d7e0521073d3c8bc07fca6dad
 Homepage: https://python.org/
 Description: Wheels for Python ensurepip
 
+Package: python-pip
+Version: 26.3-1
+Architecture: all
+Maintainer: @termux
+Installed-Size: 7772
+Depends: ca-certificates, python (>= 3.11.1-1)
+Recommends: clang, make, pkg-config
+Breaks: python (<< 3.11.1-1)
+Filename: pool/aarch64/python-pip_26.3-1_all.deb
+Size: 1122496
+MD5sum: 080448f79d1e720e9b725021b16bfc06
+SHA1: 3eec4a2209fb575c9a975134e98e5d2eaa114c84
+SHA256: 0f42eb1764317784c7dd9431470db5a00b1e8ffed5602f89ec0c938868a78dc2
+Homepage: https://pip.pypa.io/
+Description: The PyPA recommended tool for installing Python packages
+
 Package: python-static
 Version: 3.14.10-2
 Architecture: aarch64

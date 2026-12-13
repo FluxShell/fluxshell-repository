@@ -20,3 +20,9 @@
 217 DEB files; 215 stable APT entries. dpkg-perl and dpkg-scanpackages require Clang.
 
 Additional source materials: https://github.com/FluxShell/fluxshell-releases/releases/tag/repository-2026-12-13
+
+## Package update: python-pip_26.3-1_all.deb
+
+218 DEB files; 216 stable APT entries; 2 pending entries.
+
+Source materials: https://github.com/FluxShell/fluxshell-releases/releases/tag/python-pip-26.3-1

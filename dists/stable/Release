@@ -4,8 +4,7 @@ Suite: stable
 Codename: stable
 Architectures: aarch64
 Components: main
-Description: FluxShell ARM64 Package Repository
-Date: Sun, 13 Dec 2026 03:23:24 +0000
+Date: Sun, 13 Dec 2026 03:37:45 GMT
 SHA256:
- de9dec1a603fb2df95af8020c4e2b1250691622687f51bce05df79f6cf4af936 107845 main/binary-aarch64/Packages
- 68d723111085206997379c4397e79eef137f5c35be24ce2d34418c0ec846ef1d 33792 main/binary-aarch64/Packages.gz
+ 93d36798a05f3fb89bf7814c7a66c890fcd8e9d9e9139f95765803abd4caeaaf 108378 main/binary-aarch64/Packages
+ 083dfc56a0aa5bc0bf8308fb8540f0e0651cf845e203926ab8dddac0efd295ec 33974 main/binary-aarch64/Packages.gz
