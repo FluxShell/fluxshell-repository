@@ -1,0 +1,8 @@
+{
+  "channel": "alpha",
+  "versionCode": 8,
+  "versionName": "0.1.0-alpha.3.5",
+  "size": 43005298,
+  "sha256": "3ebd1a35df163213d3581e0abc0670d4543bc2c9e3a001df4bf7dc9d9721dcff",
+  "notes": "Native tmux, SSH recovery, independent authentication, improved SFTP, large-file editor and updated interface. Experimental public alpha release."
+}
