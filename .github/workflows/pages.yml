@@ -1,0 +1,35 @@
+name: FluxShell Repository Pages
+on:
+  workflow_dispatch:
+  push:
+    branches: [main, publisher-v2-test]
+permissions:
+  contents: read
+concurrency:
+  group: fluxshell-pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+      - run: bash .github/build-pages.sh . "$RUNNER_TEMP/fluxshell-site"
+      - run: python3 .github/verify-index.py "$RUNNER_TEMP/fluxshell-site"
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: ${{ runner.temp }}/fluxshell-site
+  deploy:
+    if: github.ref == 'refs/heads/main' && vars.FLUXSHELL_PAGES_DEPLOY == 'enabled'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

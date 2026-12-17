@@ -3213,3 +3213,315 @@ SHA256: 2e5097dffcb63ae018f0c3bca48adba72584f5946cdfd9fd16aa2a32901ba074
 Homepage: https://github.com/facebook/zstd
 Description: Zstandard compression
 
+Package: clang
+Version: 21.1.8-3
+Architecture: aarch64
+Maintainer: @finagolfin
+Installed-Size: 186984
+Depends: libcompiler-rt, lld, llvm, ndk-sysroot, libllvm (= 21.1.8-3)
+Breaks: libllvm (<< 16.0.0), clangd
+Replaces: libllvm (<< 16.0.0), clangd
+Filename: pool/aarch64/clang_21.1.8-3_aarch64.deb
+Size: 30783064
+MD5sum: 9bedf28a7a29363aec51966bc432fe78
+SHA1: 7fd929438b3341f35ffbb6876a9151c227b51358
+SHA256: da9b4bb9cc32d489bb897f4611f68f5f80965bd2869c5d78e6d7bd15014a5236
+Homepage: https://clang.llvm.org/
+Description: C language frontend for LLVM
+
+Package: libandroid-execinfo
+Version: 0.1-3
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 88
+Conflicts: libexecinfo
+Provides: libexecinfo
+Filename: pool/aarch64/libandroid-execinfo_0.1-3_aarch64.deb
+Size: 15256
+MD5sum: 42f4f02844afca3c91cfa16ffa7f73cd
+SHA1: 88993b136c0737a4f114b7076e59acab384250e9
+SHA256: 33cf2f81986338a800a87a9fa8d905083cde3f9345fb09fa5e0f21cc8daf4d8f
+Homepage: https://man7.org/linux/man-pages/man3/backtrace.3.html
+Description: Shared library for the backtrace system function
+
+Package: libcompiler-rt
+Version: 21.1.8-3
+Architecture: aarch64
+Maintainer: @finagolfin
+Installed-Size: 33956
+Depends: libc++
+Conflicts: libllvm (<< 21.1.3), ndk-multilib (<< 23b-6)
+Filename: pool/aarch64/libcompiler-rt_21.1.8-3_aarch64.deb
+Size: 3023644
+MD5sum: 38f3280a9a2f54b360bb0b39be2d1881
+SHA1: 6b7dbea34b50a6c479fd3703aa425791828cd958
+SHA256: ca01125ef1c907069293b62b9366f97a1d901f9896c23222145051bbd05a0673
+Homepage: https://clang.llvm.org/
+Description: Compiler runtime libraries for clang
+
+Package: libllvm
+Version: 21.1.8-3
+Architecture: aarch64
+Maintainer: @finagolfin
+Installed-Size: 170288
+Depends: libc++, libffi, libxml2, ncurses, zlib, zstd
+Conflicts: gcc, clang (<< 3.9.1-3)
+Breaks: libclang, libclang-dev, libllvm-dev
+Replaces: gcc, libclang, libclang-dev, libllvm-dev
+Filename: pool/aarch64/libllvm_21.1.8-3_aarch64.deb
+Size: 30891496
+MD5sum: 985bd28a3146b55573e4a6b7565570b8
+SHA1: 9f112a2c18de63c08b795dd4282e11e50e8b973c
+SHA256: 0e6f99564803a3b11a14a8c603f0f0d43fecab174b33fce9af3173105299febe
+Homepage: https://clang.llvm.org/
+Description: Modular compiler and toolchain technologies library
+
+Package: lld
+Version: 21.1.8-3
+Architecture: aarch64
+Maintainer: @finagolfin
+Installed-Size: 20344
+Depends: libllvm (= 21.1.8-3)
+Conflicts: binutils (<< 2.46.0-3), binutils-is-llvm
+Breaks: binutils (<< 2.46.0-3), binutils-is-llvm
+Replaces: binutils-is-llvm
+Filename: pool/aarch64/lld_21.1.8-3_aarch64.deb
+Size: 2808636
+MD5sum: 161f14dcdd0b488e84a972bd7e15ee46
+SHA1: 062987d03c4f5edb0bf4f8c1268c3bb008b92b4b
+SHA256: cc795f19f5ade09c491eb747eaee581baf7b8b5e30b4e469d000b14512205a7f
+Homepage: https://clang.llvm.org/
+Description: LLVM-based linker
+
+Package: llvm
+Version: 21.1.8-3
+Architecture: aarch64
+Maintainer: @finagolfin
+Installed-Size: 70880
+Depends: libllvm (= 21.1.8-3)
+Conflicts: binutils (<< 2.46.0-3), binutils-is-llvm
+Breaks: binutils (<< 2.46.0-3), binutils-is-llvm, libllvm (<< 11.0.0-1)
+Replaces: binutils-is-llvm, libllvm (<< 11.0.0-1)
+Filename: pool/aarch64/llvm_21.1.8-3_aarch64.deb
+Size: 14965336
+MD5sum: e5513e031237cc235f2ab0e1bd1c2a60
+SHA1: c2d85412efebc56cab9f75a1e99fc14e500c8210
+SHA256: 0773012fdba8ec162d48d4c8e7b8f05e06710c50420dbfb1086fe9480aa84584
+Homepage: https://clang.llvm.org/
+Description: LLVM modular compiler and toolchain executables
+
+Package: ndk-sysroot
+Version: 30
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 28440
+Conflicts: libutil-dev, libgcc, libandroid-support-dev
+Replaces: libutil-dev, libgcc, libandroid-support-dev, ndk-stl
+Filename: pool/aarch64/ndk-sysroot_30_aarch64.deb
+Size: 1996800
+MD5sum: a0b795b87057f064f5a0bf62d31bbcc7
+SHA1: c56179f6d793c0df47e0252d19a0e130615d0194
+SHA256: 130131ea60444f7f878d0413ddda3ac15832e9d9c47064752f129e99a7829514
+Homepage: https://developer.android.com/tools/sdk/ndk/index.html
+Description: System header and library files from the Android NDK needed for compiling C programs
+
+Package: rust-docs
+Version: 1.100.1
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 926996
+Filename: pool/aarch64/rust-docs_1.100.1_aarch64.deb
+Size: 34488372
+MD5sum: 50111c04a0938fd2216639e19f581011
+SHA1: 8070949c533cd866c18947611168e0b003ee118e
+SHA256: 91bc4ee93992ed0de40c033c1faecda4a88fb3bbf9b9b2f6748711627c9b9f3c
+Homepage: https://www.rust-lang.org/
+Description: Rust documentation
+
+Package: rust-src
+Version: 1.100.1
+Architecture: all
+Maintainer: @termux
+Installed-Size: 84652
+Breaks: rust (<< 1.74.1-1)
+Replaces: rust (<< 1.74.1-1)
+Filename: pool/aarch64/rust-src_1.100.1_all.deb
+Size: 6296084
+MD5sum: 90d2b0fa4b010bac758128c4feb333e6
+SHA1: 354ee750c7373c79a680e516e34155f80a296dd8
+SHA256: 9375f3ee70e15ff577a8e15d957765ebf13fd05d137941eb1f8ebff8b115443f
+Homepage: https://www.rust-lang.org/
+Description: Rust source code files
+
+Package: rust-std-aarch64-linux-android
+Version: 1.100.1
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 20304
+Breaks: rust (<< 1.74.1-1)
+Replaces: rust (<< 1.74.1-1)
+Filename: pool/aarch64/rust-std-aarch64-linux-android_1.100.1_aarch64.deb
+Size: 3568692
+MD5sum: e0e259639808befe27840e9ffbccfcce
+SHA1: 4f2db3ea5aca6a6cf5b99f1b83339f81fdedb8d4
+SHA256: 6e81c75cb76b6e6d84f5210d201512a565b03e214437e16ca837bf5147d277bc
+Homepage: https://www.rust-lang.org/
+Description: Component files for target aarch64-linux-android
+
+Package: rust-std-armv7-linux-androideabi
+Version: 1.100.1
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 15064
+Breaks: rust (<< 1.74.1-1)
+Replaces: rust (<< 1.74.1-1)
+Filename: pool/aarch64/rust-std-armv7-linux-androideabi_1.100.1_aarch64.deb
+Size: 3286848
+MD5sum: 1f7fe54df5bbef6689b34da5091c7184
+SHA1: 782c5c9afd3c6e338ced9211a3992c22ea8b6c4e
+SHA256: 8ba9e7a0dbaedecdef83b2ecdd3498a38e484edce015574f3be3b4b7ed32ba08
+Homepage: https://www.rust-lang.org/
+Description: Component files for target armv7-linux-androideabi
+
+Package: rust-std-i686-linux-android
+Version: 1.100.1
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 14556
+Breaks: rust (<< 1.74.1-1)
+Replaces: rust (<< 1.74.1-1)
+Filename: pool/aarch64/rust-std-i686-linux-android_1.100.1_aarch64.deb
+Size: 3308336
+MD5sum: a470e3fa92acfcfe70754680ce34d161
+SHA1: 2a7c2c82e31a4b959c822decf98af2462decdb33
+SHA256: cc6804ac041afdac5f7c6e249deedbf2ac16c0278e2bd213226b1aeb02162eb4
+Homepage: https://www.rust-lang.org/
+Description: Component files for target i686-linux-android
+
+Package: rust-std-wasm32-unknown-unknown
+Version: 1.100.1
+Architecture: all
+Maintainer: @termux
+Installed-Size: 90356
+Breaks: rust-std-wasm32 (<< 1.74.1-1)
+Replaces: rust-std-wasm32 (<< 1.74.1-1)
+Filename: pool/aarch64/rust-std-wasm32-unknown-unknown_1.100.1_all.deb
+Size: 20854716
+MD5sum: 0845c4159f3a153829bbd6dab121afe4
+SHA1: 268fd847ec025b11522a1b55ca929fb4a622dc7a
+SHA256: 269b5e7358bcd9632cbb9a3c5f345dc257ae913ca1117d27c3bbe26b91f0be1f
+Homepage: https://www.rust-lang.org/
+Description: Component files for target wasm32-unknown-unknown
+
+Package: rust-std-wasm32-wasip1
+Version: 1.100.1
+Architecture: all
+Maintainer: @termux
+Installed-Size: 95116
+Filename: pool/aarch64/rust-std-wasm32-wasip1_1.100.1_all.deb
+Size: 22042216
+MD5sum: 5014ea49ca0743a64e8ae3fe85383ad6
+SHA1: 797b9f1594755c66c88b37a31073fe3596f38743
+SHA256: 81142f60d947198a210c2ce5c643195ffc4c9526770659c1a4cc9029f22bc478
+Homepage: https://www.rust-lang.org/
+Description: Component files for target wasm32-wasip1
+
+Package: rust-std-wasm32-wasip2
+Version: 1.100.1
+Architecture: all
+Maintainer: @termux
+Installed-Size: 97916
+Filename: pool/aarch64/rust-std-wasm32-wasip2_1.100.1_all.deb
+Size: 22641528
+MD5sum: 50984c52fcd7bc58542370e4ddb2ddc8
+SHA1: 4962a811201ab3bff0ed39d696771354a427e7f4
+SHA256: 32be9090a95b6425df2d4a9db316375bcee9d01109cacb680c68be4835e7c022
+Homepage: https://www.rust-lang.org/
+Description: Component files for target wasm32-wasip2
+
+Package: rust-std-wasm32-wasip3
+Version: 1.100.1
+Architecture: all
+Maintainer: @termux
+Installed-Size: 98548
+Filename: pool/aarch64/rust-std-wasm32-wasip3_1.100.1_all.deb
+Size: 22831308
+MD5sum: 7ec277161aafb2c1b478909186715814
+SHA1: 417e399491ca9c21a3eb8364f219bc1411616cf8
+SHA256: 3946b81158f72a806d2e799e0fb2127c73e86b72b370e11320259a052ceae52f
+Homepage: https://www.rust-lang.org/
+Description: Component files for target wasm32-wasip3
+
+Package: rust-std-wasm32v1-none
+Version: 1.100.1
+Architecture: all
+Maintainer: @termux
+Installed-Size: 57668
+Filename: pool/aarch64/rust-std-wasm32v1-none_1.100.1_all.deb
+Size: 12253864
+MD5sum: d626cd18ca21d01851e1a5000dc77680
+SHA1: 62f198bd8c69d4a936ea1c33d9e6069aff101054
+SHA256: 43432ca91b6ff4765a12201b967f81b559582edb009c7c56a65c223d52d23383
+Homepage: https://www.rust-lang.org/
+Description: Component files for target wasm32v1-none
+
+Package: rust-std-x86-64-linux-android
+Version: 1.100.1
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 15836
+Breaks: rust (<< 1.74.1-1)
+Replaces: rust (<< 1.74.1-1)
+Filename: pool/aarch64/rust-std-x86-64-linux-android_1.100.1_aarch64.deb
+Size: 3190132
+MD5sum: a03b7f27384e9c1498af89057af41a4a
+SHA1: a15e6520ea8eae206ba322ca8d2d228d02693b82
+SHA256: 1bde227c77672f8e6bf372eb37a23bd4902a6fee50eaf0f86e209f3c32522f40
+Homepage: https://www.rust-lang.org/
+Description: Component files for target x86_64-linux-android
+
+Package: rust
+Version: 1.100.1
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 585988
+Depends: clang, libandroid-execinfo, libc++, libllvm (<< 22), lld, openssl, zlib
+Suggests: rust-analyzer
+Filename: pool/aarch64/rust_1.100.1_aarch64.deb
+Size: 128203100
+MD5sum: ed61cf9e4e028e766f2fdcb7185b907a
+SHA1: 87342c2b785b3e1bcadb35747d6f7adba02edde8
+SHA256: d9a704f70f3c29df9a2f591766637841f946b2bd52d75beae2b2e26f7d22fb01
+Homepage: https://www.rust-lang.org/
+Description: Systems programming language focused on safety, speed and concurrency
+
+Package: rustc-dev
+Version: 1.100.1
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 311016
+Breaks: rust (<< 1.74.1-1)
+Replaces: rust (<< 1.74.1-1)
+Filename: pool/aarch64/rustc-dev_1.100.1_aarch64.deb
+Size: 72671688
+MD5sum: 48cc8906b4102d433d1689af1daeb193
+SHA1: 7ac1ec3591a93c9cb629edd0882dd00df36d5af7
+SHA256: e2d46dadaefc2d0049c56608caeb46cbb48454e1639439dbb3d047f60bae58c9
+Homepage: https://www.rust-lang.org/
+Description: Rust compiler development libs
+
+Package: rustc-src
+Version: 1.100.1
+Architecture: all
+Maintainer: @termux
+Installed-Size: 44208
+Breaks: rust (<< 1.74.1-1)
+Replaces: rust (<< 1.74.1-1)
+Filename: pool/aarch64/rustc-src_1.100.1_all.deb
+Size: 5729288
+MD5sum: c7a18b4aaddf9e4c4d7556d890ad4611
+SHA1: fd0641ce629c5c86c09600c276437d2c31a0a9a6
+SHA256: 60c3c817751fe4dffa98414a21a8b27b4abdcd21d87d6b622ff2b7c8aad63962
+Homepage: https://www.rust-lang.org/
+Description: Rust compiler source code files
+
