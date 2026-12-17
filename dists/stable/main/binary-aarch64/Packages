@@ -3525,3 +3525,2101 @@ SHA256: 60c3c817751fe4dffa98414a21a8b27b4abdcd21d87d6b622ff2b7c8aad63962
 Homepage: https://www.rust-lang.org/
 Description: Rust compiler source code files
 
+Package: apr
+Version: 1.7.6-2
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 1268
+Depends: libuuid
+Breaks: apr-dev
+Replaces: apr-dev
+Filename: pool/aarch64/apr_1.7.6-2_aarch64.deb
+Size: 237612
+MD5sum: 0653c9853f8707936d34223059228c11
+SHA1: c371a8961b11717a839bdf9c6f28afa0d296c16f
+SHA256: 8ca88ca27dfa1e5ed830873159d5349422cd26ba8e176a5d87efbb623c76f01e
+Homepage: https://apr.apache.org/
+Description: Apache Portable Runtime Library
+
+Package: apr-static
+Version: 1.7.6-2
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 424
+Depends: apr (= 1.7.6-2)
+Filename: pool/aarch64/apr-static_1.7.6-2_aarch64.deb
+Size: 83580
+MD5sum: f34d0f4457101be639786dc1ab31dc20
+SHA1: 0917d23d3ed5d242c82d0addc1a9605463c16ab6
+SHA256: 3ad6c60d6e18bdcc20c09d8ec592eed5835de0f6578029fb582705887e70eb18
+Homepage: https://apr.apache.org/
+Description: Static libraries for apr
+
+Package: apr-util
+Version: 1.6.6
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 588
+Depends: apr, libcrypt, libexpat, libiconv, libuuid
+Breaks: apr-util-dev
+Replaces: apr-util-dev
+Filename: pool/aarch64/apr-util_1.6.6_aarch64.deb
+Size: 112260
+MD5sum: 88042d9c16cfee4b8ef53d3f54eba19c
+SHA1: 843b37ae1b7226068464288b2fcb3236216bfaf5
+SHA256: 44bb110bf1bf91d5e4494cf27fbaf1d8ddff8757d92b586c2a2e57e9a12372fa
+Homepage: https://apr.apache.org/
+Description: Apache Portable Runtime Utility Library
+
+Package: apr-util-static
+Version: 1.6.6
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 324
+Depends: apr-util (= 1.6.6)
+Filename: pool/aarch64/apr-util-static_1.6.6_aarch64.deb
+Size: 69300
+MD5sum: 8cd90b5847875dd3359a846edcee9db8
+SHA1: 7e01d5c8323ddbdbf40d2a0d75ea65736188911e
+SHA256: 8b0fd48351af7929c332aa1ee2fc7dbf65c3c701ebeb760623ec37b59e2f7789
+Homepage: https://apr.apache.org/
+Description: Static libraries for apr-util
+
+Package: bat
+Version: 0.27.0
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 7084
+Depends: less
+Filename: pool/aarch64/bat_0.27.0_aarch64.deb
+Size: 2833868
+MD5sum: 122282d4a822d15300ba134d7755cec1
+SHA1: 63f0624f9877e565e417f1343e8086eadb8094c7
+SHA256: 57711739e9060c00a3e480f5d6ff82946f5928f7ab08a6968bde2b7759961afe
+Homepage: https://github.com/sharkdp/bat
+Description: A cat(1) clone with wings
+
+Package: bc
+Version: 1.08.2-1
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 252
+Depends: readline,flex
+Filename: pool/aarch64/bc_1.08.2-1_aarch64.deb
+Size: 75900
+MD5sum: b9189f216806702227e48bceee2047eb
+SHA1: 8363d9b35075c93c5413120c11387d148d9bbe10
+SHA256: 07d2b2183e54483c584503aaf96e998bd3c422d4b27aec1afea150394072b1f0
+Homepage: https://www.gnu.org/software/bc/
+Description: Arbitrary precision numeric processing language
+
+Package: binutils
+Version: 2.47
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 19728
+Depends: libc++, zlib, zstd
+Breaks: binutils (<< 2.46), binutils-bin, binutils-libs, binutils-dev
+Replaces: binutils (<< 2.46), binutils-bin, binutils-libs, binutils-dev
+Filename: pool/aarch64/binutils_2.47_aarch64.deb
+Size: 2450480
+MD5sum: 595e9e6c24c34827626ce1159386c9b6
+SHA1: 0f5789e4364a5ae9f2ecfe39b6128ecc37f803f8
+SHA256: 772e3127682f7e1b3f96209614c748f3a59ac431d24f7999a666ac759a8f43a5
+Homepage: https://www.gnu.org/software/binutils/
+Description: A GNU collection of binary utilities
+
+Package: binutils-cross
+Version: 2.47
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 17892
+Filename: pool/aarch64/binutils-cross_2.47_aarch64.deb
+Size: 2337636
+MD5sum: 8e0427fd85d6beca72045ac97946e8bc
+SHA1: 8dac446689c5e68d320c640ff71a553233316e03
+SHA256: ab1dc1041904be32a2991910e81714990b48abe6a6d73724c2d4f39178b4a9bb
+Homepage: https://www.gnu.org/software/binutils/
+Description: GNU Binutils for cross build on the host (NOT for Termux)
+
+Package: c-ares
+Version: 1.34.9
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 1116
+Depends: resolv-conf
+Breaks: c-ares-dev
+Replaces: c-ares-dev
+Filename: pool/aarch64/c-ares_1.34.9_aarch64.deb
+Size: 200112
+MD5sum: 1e7d71e9bd4924065087d070dc555816
+SHA1: 7128ba262884ee483bc5197023fee9fb9ba9ae0b
+SHA256: 598cb442103eaf17131b3e4c2b099d83565c0e74fe680e8da00c456fd979d41d
+Homepage: https://c-ares.org/
+Description: Library for asynchronous DNS requests (including name resolves)
+
+Package: eza
+Version: 0.23.5
+Architecture: aarch64
+Maintainer: Joshua Kahn <tom@termux.dev>
+Installed-Size: 1784
+Depends: libgit2
+Breaks: exa
+Replaces: exa
+Filename: pool/aarch64/eza_0.23.5_aarch64.deb
+Size: 598988
+MD5sum: e597ea6cc5c22d999584ae77e079347d
+SHA1: 2077c963cfc8d9ae58d241a2d3a81d926d2704bb
+SHA256: a2d7fd408152b969d6e64ff8ca8f55f99eaddd9f18c754a865cbd7822a3c8f09
+Homepage: https://github.com/eza-community/eza
+Description: A modern replacement for ls
+
+Package: fd
+Version: 10.5.2
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 3296
+Filename: pool/aarch64/fd_10.5.2_aarch64.deb
+Size: 969084
+MD5sum: 84802053b70d6ae03070fd9e9373fe79
+SHA1: fdfeeb6f83dd06446f5bacdf837883e79e241047
+SHA256: 64fe6f3a353fab429b1557f7979cba3d3c87bc40d396b2f27806fd48ca33ff8b
+Homepage: https://github.com/sharkdp/fd
+Description: Simple, fast and user-friendly alternative to find
+
+Package: fish
+Version: 4.9.3
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 34824
+Depends: bc, libandroid-support, libc++, mandoc, ncurses, ncurses-utils, pcre2
+Filename: pool/aarch64/fish_4.9.3_aarch64.deb
+Size: 7168764
+MD5sum: 1cca641c8e5a99e2a8f3a1429664e456
+SHA1: cc496e3df96833a501eb2220365c07e8980441e9
+SHA256: a8d5a76234dafb3038b3ef73a1f6cf76a6e0aa1fb12a051ad08ff0a532a342b4
+Homepage: https://fishshell.com/
+Description: The user-friendly command line shell
+
+Package: flex
+Version: 2.7.18
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 1308
+Depends: m4
+Conflicts: flex-dev
+Replaces: flex-dev
+Filename: pool/aarch64/flex_2.7.18_aarch64.deb
+Size: 251760
+MD5sum: 73a5d147ab4d12d2484886c4126ebb4f
+SHA1: 7e0de8fd83909a278e83d878947e701a461ec012
+SHA256: 576b1db2c6803e4e833710c5622d919c19c654efcfd81161c578ee3f381148fc
+Homepage: https://github.com/westes/flex
+Description: Fast lexical analyser generator
+
+Package: flex-static
+Version: 2.7.18
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 36
+Depends: flex (= 2.7.18)
+Filename: pool/aarch64/flex-static_2.7.18_aarch64.deb
+Size: 1896
+MD5sum: 07941d1bf5d73cce98970e249b2c7206
+SHA1: b2c684f39e398c527b2e1c762aadbab6446bd522
+SHA256: b9f926cc0f333121632c8d578c2ea0cc5ea1961dc6577aefd6b44a92a2813eca
+Homepage: https://github.com/westes/flex
+Description: Static libraries for flex
+
+Package: fontconfig
+Version: 2.18.4
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 888
+Depends: freetype, libexpat, ttf-dejavu
+Breaks: fontconfig-dev
+Replaces: fontconfig-dev
+Filename: pool/aarch64/fontconfig_2.18.4_aarch64.deb
+Size: 141036
+MD5sum: b55072b2e6feaacf2de0d7a503dc72fd
+SHA1: 3992f2011da6e2edadbe9931c408456094342480
+SHA256: 7e0a4465dc0db90e20d5e1f35e9324f98336ed22433e14ad05aea7d802668b7a
+Homepage: https://www.freedesktop.org/wiki/Software/fontconfig/
+Description: Library for configuring and customizing font access
+
+Package: fontconfig-static
+Version: 2.18.4
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 692
+Depends: fontconfig (= 2.18.4)
+Filename: pool/aarch64/fontconfig-static_2.18.4_aarch64.deb
+Size: 136096
+MD5sum: 79a71e9314e486604d96cdac77b86a17
+SHA1: 4b2312a680e6e76740daddf757e52fff41043f3d
+SHA256: 299d690d8cfaf3dfcc438379f768c1440ea91d859e8c3ce8a89abf185b1f1ecf
+Homepage: https://www.freedesktop.org/wiki/Software/fontconfig/
+Description: Static libraries for fontconfig
+
+Package: fontconfig-utils
+Version: 2.18.4
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 132
+Depends: fontconfig (= 2.18.4)
+Filename: pool/aarch64/fontconfig-utils_2.18.4_aarch64.deb
+Size: 14608
+MD5sum: aa8e614cd662428e8e110b5697cdd323
+SHA1: 18c11bd8cca82599fff93645d4dd7d29727f7a88
+SHA256: eb25ac802ec811b2e61238204785510fe9992ed6af1824e0dca05de392eb4ea9
+Homepage: https://www.freedesktop.org/wiki/Software/fontconfig/
+Description: Fontconfig binaries
+
+Package: freetype
+Version: 2.15.0
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 1728
+Depends: brotli, libbz2, libpng, zlib
+Breaks: freetype-dev
+Replaces: freetype-dev
+Filename: pool/aarch64/freetype_2.15.0_aarch64.deb
+Size: 421764
+MD5sum: 693e53c8446616d8d812d4605ddde6ac
+SHA1: 17dcb2e7f1b83ae56a8ac667956d669a3e6909d7
+SHA256: 76ddfb84042fb1970cdb6a95e198b6ce141cf4211493a1eab584e34905e4ad37
+Homepage: https://www.freetype.org
+Description: Software font engine capable of producing high-quality output
+
+Package: freetype-static
+Version: 2.15.0
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 1004
+Depends: freetype (= 2.15.0)
+Filename: pool/aarch64/freetype-static_2.15.0_aarch64.deb
+Size: 312456
+MD5sum: e836678da620398fc18818eea2e674e8
+SHA1: b0b2000c1043bd01ecce46d0b1920b40ebff4555
+SHA256: aea843ed24e36927b017b9a23cde5c9f4a9f60c446fe5a8f5539ea47bccbc38b
+Homepage: https://www.freetype.org
+Description: Static libraries for freetype
+
+Package: fzf
+Version: 0.75.0
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 5900
+Depends: bash, findutils, ncurses-utils
+Suggests: tmux
+Filename: pool/aarch64/fzf_0.75.0_aarch64.deb
+Size: 1612944
+MD5sum: 30ecc1d4a4f0d84c8dca1c8abf6098ff
+SHA1: f288c2f3830b5329476c3cfe007cfd06d2284ace
+SHA256: 56f23c8b1c30bfddcadc498dd9515259e6729ac8529cab2514f8e3242a0555e0
+Homepage: https://junegunn.github.io/fzf/
+Description: Command-line fuzzy finder
+
+Package: g-ir-scanner
+Version: 1.86.0-2
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 1076
+Depends: ldd, python, gobject-introspection (= 1.86.0-2)
+Breaks: gobject-introspection (<< 1.74.0-1)
+Replaces: gobject-introspection (<< 1.74.0-1)
+Filename: pool/aarch64/g-ir-scanner_1.86.0-2_aarch64.deb
+Size: 130532
+MD5sum: b8ab74f1913d540cc48f04f8bbe27a95
+SHA1: 11a4e9bbf0c69ebf15b77fcc605365af0cf06189
+SHA256: 133d477216f820cbb1c23d02f82726d77c33059f1b68c70f6d66f779877bcf22
+Homepage: https://gi.readthedocs.io/
+Description: A tool which generates GIR XML files
+
+Package: gh
+Version: 2.106.1
+Architecture: aarch64
+Maintainer: Krishna kanhaiya @kcubeterm
+Installed-Size: 42792
+Recommends: openssh
+Filename: pool/aarch64/gh_2.106.1_aarch64.deb
+Size: 10036184
+MD5sum: 8a6b58621198216f342069f053ecd69d
+SHA1: 870636acf27c110c80d488e9fb89f6f257086074
+SHA256: 409d400095921e6cce1bec076b1cf9b582b4a638f3ed01def00fdc818f3e1b32
+Homepage: https://cli.github.com/
+Description: GitHub’s official command line tool
+
+Package: git
+Version: 2.56.1-1
+Architecture: aarch64
+Maintainer: Joshua Kahn <tom@termux.dev>
+Installed-Size: 25088
+Depends: libcurl, libexpat, libiconv, less, openssl, pcre2, zlib
+Recommends: openssh
+Suggests: perl
+Filename: pool/aarch64/git_2.56.1-1_aarch64.deb
+Size: 4574732
+MD5sum: cd98df0a591a27683af19e3f9fb7cf62
+SHA1: cf805e45d7d269c77602fecfa7b722d50751eca2
+SHA256: c35fc2357e392f968661b3b2a6149bde857cfa90b2968006486b76e98da116b9
+Homepage: https://git-scm.com/
+Description: Fast, scalable, distributed revision control system
+
+Package: git-gitk
+Version: 2.56.1-1
+Architecture: all
+Maintainer: Joshua Kahn <tom@termux.dev>
+Installed-Size: 988
+Depends: tk, git (= 2.56.1-1)
+Filename: pool/aarch64/git-gitk_2.56.1-1_all.deb
+Size: 145548
+MD5sum: 28d3af79746008dd0d8311297be433c9
+SHA1: 2fdcefde56655c9b03448cf5e38f6cb655bcafdf
+SHA256: ff25c0f5882839831655f9d5e10e59c4126bb7b4a1b59e8d7354d43294065047
+Homepage: https://git-scm.com/
+Description: Git repository browser
+
+Package: git-gui
+Version: 2.56.1-1
+Architecture: all
+Maintainer: Joshua Kahn <tom@termux.dev>
+Installed-Size: 1560
+Depends: tk, git (= 2.56.1-1)
+Filename: pool/aarch64/git-gui_2.56.1-1_all.deb
+Size: 215564
+MD5sum: 09c7ab257d34a43d8e8ca750426ddbdc
+SHA1: 7a33b0f3d7b4d088ccb540f0e9da11d6dfabfaf0
+SHA256: ac35dcf1ee017259f6f498bea70948c9044780903865af3b0c71fc1287b4c099
+Homepage: https://git-scm.com/
+Description: A graphical interface to Git
+
+Package: git-svn
+Version: 2.56.1-1
+Architecture: all
+Maintainer: Joshua Kahn <tom@termux.dev>
+Installed-Size: 320
+Depends: subversion-perl, git (= 2.56.1-1)
+Filename: pool/aarch64/git-svn_2.56.1-1_all.deb
+Size: 75584
+MD5sum: 565ec3d540890fb0fb49f73b76d78899
+SHA1: 926c33e944e82e67658b865e587b09c0bf58daea
+SHA256: 67c7b4668f8a6c9ff8f2de7a479d863619a8686dc49bdf712519ba2c4d46e960
+Homepage: https://git-scm.com/
+Description: Convert between Git and Subversion repositories
+
+Package: gobject-introspection
+Version: 1.86.0-2
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 1456
+Depends: glib, libffi
+Suggests: g-ir-scanner
+Filename: pool/aarch64/gobject-introspection_1.86.0-2_aarch64.deb
+Size: 203664
+MD5sum: be771c218f0b6cf2e7ad9b4b5577c295
+SHA1: 017ad931cbb1c5f4ab28ef762045d188b7b7975a
+SHA256: 44f38289b5fce67233eb7e83121d00698ee125adc3970f9e76473ce05508c3ef
+Homepage: https://gi.readthedocs.io/
+Description: Uniform machine readable API
+
+Package: harfbuzz
+Version: 15.2.0
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 5848
+Depends: freetype, glib, libcairo, libgraphite
+Breaks: harfbuzz-dev
+Replaces: harfbuzz-dev
+Filename: pool/aarch64/harfbuzz_15.2.0_aarch64.deb
+Size: 994228
+MD5sum: 79613201c7f1f28a1764286b622930a5
+SHA1: 979123af85893c55acb3cff573160d52e2d57d11
+SHA256: 97a0158ad7d1b2639ebb24ac9ff66823da652049d1e0fc37c310f721edaa05e4
+Homepage: https://www.freedesktop.org/wiki/Software/HarfBuzz/
+Description: OpenType text shaping engine
+
+Package: harfbuzz-icu
+Version: 15.2.0
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 60
+Depends: libicu, harfbuzz (= 15.2.0)
+Breaks: harfbuzz (<< 7.0.0)
+Replaces: harfbuzz (<< 7.0.0)
+Filename: pool/aarch64/harfbuzz-icu_15.2.0_aarch64.deb
+Size: 5472
+MD5sum: e4c147600f76e261a832cd6727b71a13
+SHA1: 95d641aeae1ace78a0bab0bc00563b6e137300ce
+SHA256: de28d4065a8800838af574df7e6bf594f10f0a4a06d46e30c5f2917fe2bc9a7b
+Homepage: https://www.freedesktop.org/wiki/Software/HarfBuzz/
+Description: OpenType text shaping engine ICU backend
+
+Package: harfbuzz-utils
+Version: 15.2.0
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 424
+Depends: harfbuzz (= 15.2.0)
+Filename: pool/aarch64/harfbuzz-utils_15.2.0_aarch64.deb
+Size: 87060
+MD5sum: e3fce31cb815633cac7469839fd851e7
+SHA1: a0d4f1fe9e44ae3cbdae6ba340d3822d0ff56651
+SHA256: efa9337b0f5d6c6f50e0d502acdd1c75a50ade1b3fa07e98950144a036e773f0
+Homepage: https://www.freedesktop.org/wiki/Software/HarfBuzz/
+Description: Tools using the harfbuzz library
+
+Package: htop
+Version: 3.5.3
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 444
+Depends: libandroid-support, ncurses
+Conflicts: htop-legacy
+Breaks: htop-legacy
+Replaces: htop-legacy
+Filename: pool/aarch64/htop_3.5.3_aarch64.deb
+Size: 130956
+MD5sum: fd97a4b3628d2beeca1e73cbbbe610d8
+SHA1: e4e4d908e0180639898226958f3081684c300e4d
+SHA256: c645a493695849e11a873599c58fbadfb73b87382f33f4e21bf0520d755e8b5b
+Homepage: https://htop.dev/
+Description: Interactive process viewer for Linux
+
+Package: icu-devtools
+Version: 79.1
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 944
+Depends: libicu (= 79.1)
+Filename: pool/aarch64/icu-devtools_79.1_aarch64.deb
+Size: 204760
+MD5sum: 757030f4634752276945d64485bbb72a
+SHA1: c711b0f68cf3e35a29598d611e531c4ee2b92e20
+SHA256: e8765d678fb82becd33813235fcbefebcd4c5dd7146af2bab89cf95c382a9850
+Homepage: http://site.icu-project.org/home
+Description: Development utilities for International Components for Unicode
+
+Package: jq
+Version: 1.8.2
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 524
+Depends: oniguruma
+Breaks: jq-dev
+Replaces: jq-dev
+Filename: pool/aarch64/jq_1.8.2_aarch64.deb
+Size: 184800
+MD5sum: 8d630d2e571bbf5e6003f034a7d917f5
+SHA1: 742a28ca5c4c6c481ba925e2a1aff1d4fc7dbb93
+SHA256: 87adaa26e1a8c6c667816445762951f0d232a9e79c694f4e184898f37cfa4fb4
+Homepage: https://jqlang.org/
+Description: Command-line JSON processor
+
+Package: jq-static
+Version: 1.8.2
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 628
+Depends: jq (= 1.8.2)
+Filename: pool/aarch64/jq-static_1.8.2_aarch64.deb
+Size: 141860
+MD5sum: 8ca127f97b961e1e53e3727ab7bb6538
+SHA1: 6a418bfc10b2ba94e8c00af6de2f87c8f48fe8d2
+SHA256: 5d4641636bc72d8a218763cdbf7998ecb01a8ade2446bd093ee56f6ba8143f12
+Homepage: https://jqlang.org/
+Description: Static libraries for jq
+
+Package: ldd
+Version: 0.3-2
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 44
+Depends: bash, binutils
+Conflicts: binutils (<< 2.39-1)
+Filename: pool/aarch64/ldd_0.3-2_aarch64.deb
+Size: 1832
+MD5sum: 5afc620567e75724bbb1eeb4f8ee99cf
+SHA1: 4f413dd9d505cfa686010eb78ead07dc35b5ee66
+SHA256: 16d137b2ba97b45e2d4dea5c0d74b6fbb782cbdef720aa85b6a15358dbbd31a2
+Homepage: https://github.com/termux/termux-packages
+Description: Fake ldd command
+
+Package: libandroid-execinfo-static
+Version: 0.1-3
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 36
+Depends: libandroid-execinfo (= 0.1-3)
+Filename: pool/aarch64/libandroid-execinfo-static_0.1-3_aarch64.deb
+Size: 2416
+MD5sum: d2bd37726ce41e3ba5c48eb8c29c8c72
+SHA1: 17900055b67b19e7883982741b6f78ee0a6ea51e
+SHA256: d9a1510315ef4014f3451a37ac496e2554812161a3044ae43b8e134d55637e86
+Homepage: https://man7.org/linux/man-pages/man3/backtrace.3.html
+Description: Static libraries for libandroid-execinfo
+
+Package: libandroid-spawn
+Version: 0.3
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 96
+Depends: libc++
+Filename: pool/aarch64/libandroid-spawn_0.3_aarch64.deb
+Size: 16188
+MD5sum: 8b2fc114855093c2becef7f26813e56f
+SHA1: fb1aefce4374a82a9984988d4051b07a7868640f
+SHA256: a599ceb26bf57594d6676ba14f34b0b4bfeb2e95dd12ace9163ba51dc2b9ac49
+Homepage: https://man7.org/linux/man-pages/man3/posix_spawn.3.html
+Description: Shared library for the posix_spawn system function
+
+Package: libandroid-spawn-static
+Version: 0.3
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 44
+Depends: libandroid-spawn (= 0.3)
+Filename: pool/aarch64/libandroid-spawn-static_0.3_aarch64.deb
+Size: 4044
+MD5sum: 95ef81e6dbf740516b9b7ee8315ed831
+SHA1: d636a78ef0e7492e64bd5f80a567a53a2d03ed75
+SHA256: c6c38bbb6e2511b6317e2fc31e0aec50e11f161dd9f7a64d5b4a1af6563c48cf
+Homepage: https://man7.org/linux/man-pages/man3/posix_spawn.3.html
+Description: Static libraries for libandroid-spawn
+
+Package: libcairo
+Version: 1.18.6
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 1640
+Depends: fontconfig, freetype, glib, libandroid-shmem, libandroid-execinfo, liblzo, libpixman, libpng, libx11, libxcb, libxext, libxrender, zlib
+Breaks: libcairo-dev, libcairo-gobject
+Replaces: libcairo-dev, libcairo-gobject
+Filename: pool/aarch64/libcairo_1.18.6_aarch64.deb
+Size: 487832
+MD5sum: d48366c9d2106a93453555922c5adc52
+SHA1: df848766b507a1ffc6f87af720ad0f4948a317f4
+SHA256: 728117f0b0a142b146641294815743ce6e76753f31984680622741b3e0579e3d
+Homepage: https://cairographics.org
+Description: Cairo 2D vector graphics library
+
+Package: libcap
+Version: 2.78
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 564
+Depends: attr
+Breaks: libcap-dev
+Replaces: libcap-dev
+Filename: pool/aarch64/libcap_2.78_aarch64.deb
+Size: 79320
+MD5sum: 7c7493bb69f06c58b562d4d6b412a04d
+SHA1: dc9c05c6a61b024ba8745c3d3314586e70427846
+SHA256: 17f391d2157eee7ddeaa5c523b822bfd8d89456a4ccb855abc4d7b17e0bc8392
+Homepage: https://sites.google.com/site/fullycapable/
+Description: POSIX 1003.1e capabilities
+
+Package: libcap-static
+Version: 2.78
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 88
+Depends: libcap (= 2.78)
+Filename: pool/aarch64/libcap-static_2.78_aarch64.deb
+Size: 15352
+MD5sum: 5e06f6e609bdee3857e85eb680b29bd8
+SHA1: 2ae913acd165bf0e81e7885cb09cdac5e3c37cd1
+SHA256: 638c87eb1fb41d282ed958d3dbb809f8fd0a4c3a0b93621c5fbcff9c3ae67916
+Homepage: https://sites.google.com/site/fullycapable/
+Description: Static libraries for libcap
+
+Package: libgit2
+Version: 1.9.7
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 3712
+Depends: libssh2, openssl, pcre2, zlib
+Breaks: libgit2-dev
+Replaces: libgit2-dev
+Filename: pool/aarch64/libgit2_1.9.7_aarch64.deb
+Size: 721536
+MD5sum: 56b48da6ad9bf763a4a845aa876b66dd
+SHA1: 9b7acade1e71dc3d9c4f3444c128322e96d04265
+SHA256: a8acf1d0057ebbe0f9e076aa2b86ab4bd2647eacc3ba4ccaa5087ace0097d9ee
+Homepage: https://libgit2.org/
+Description: C library implementing Git core methods
+
+Package: libgraphite
+Version: 1.3.15
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 296
+Depends: libc++
+Breaks: libgraphite-dev
+Replaces: libgraphite-dev
+Filename: pool/aarch64/libgraphite_1.3.15_aarch64.deb
+Size: 82476
+MD5sum: 689f666ae7671e6d8c2d6be6e44cc63b
+SHA1: 1161a427eafa6d20ef29667555366b87c01efa73
+SHA256: 5d34f3c8c8b9439c6327e89a1c849f4c7fb2ab06f2d509158dfbca3ef96bf7f0
+Homepage: https://github.com/silnrsi/graphite
+Description: Font system for multiple languages
+
+Package: libicu
+Version: 79.1
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 44152
+Depends: libc++
+Breaks: libicu-dev
+Replaces: libicu-dev
+Filename: pool/aarch64/libicu_79.1_aarch64.deb
+Size: 10314264
+MD5sum: 606eecedb28a78c88eec9b690d7bc387
+SHA1: 7194e7062db6081b6396933f5cd1b0f2ac8041d7
+SHA256: 16401236cd5a3fe12763e3033cbb9123ad38d82c61fed7279e49de7a558762f2
+Homepage: http://site.icu-project.org/home
+Description: International Components for Unicode library
+
+Package: libicu-static
+Version: 79.1
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 45748
+Depends: libicu (= 79.1)
+Filename: pool/aarch64/libicu-static_79.1_aarch64.deb
+Size: 10092620
+MD5sum: 1c72d35114f8c34a02391805b4cf1c08
+SHA1: 708d29910a1a86a4d116b881bb6f84fd76ec1266
+SHA256: f690b5f20207f7ca7f2448745888e327ebdc7d968f9415bed97c6c46292120e5
+Homepage: http://site.icu-project.org/home
+Description: Static libraries for libicu
+
+Package: libllvm-static
+Version: 21.1.8-3
+Architecture: aarch64
+Maintainer: @finagolfin
+Installed-Size: 914176
+Depends: libllvm (= 21.1.8-3)
+Filename: pool/aarch64/libllvm-static_21.1.8-3_aarch64.deb
+Size: 89435944
+MD5sum: 6a25e76440da87d038fd7c8620a43a18
+SHA1: cf98f6d2d2ffa5e416cbf9217c0851f8ea01c4ff
+SHA256: aec6913b807154209101160e175e15141bbf8d9186a64fe1fb3103b6eaf2fa97
+Homepage: https://clang.llvm.org/
+Description: Static libraries for libllvm
+
+Package: liblzo
+Version: 2.10-5
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 448
+Breaks: liblzo-dev
+Replaces: liblzo-dev
+Filename: pool/aarch64/liblzo_2.10-5_aarch64.deb
+Size: 69600
+MD5sum: 5e39bf8afb4366217bd47aa291bcbd8b
+SHA1: e30970c956bbf1ff26fd045aaf42f0fceeaf1960
+SHA256: 9f4059418d693b34d71bb8ec76820b6db92c987673ba4a69a6969ab9eb5d4104
+Homepage: http://www.oberhumer.com/opensource/lzo
+Description: Portable lossless data compression library
+
+Package: liblzo-static
+Version: 2.10-5
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 232
+Depends: liblzo (= 2.10-5)
+Filename: pool/aarch64/liblzo-static_2.10-5_aarch64.deb
+Size: 34428
+MD5sum: 658b8a90a83cb1c13421a9e0b88fe449
+SHA1: 195780cbcb908a643930ffe8d6f51cfc22a1b802
+SHA256: b607ba72108fd2f100c61f940ac5edc1e6926853e9c1eed95cab2dbb9fa03b13
+Homepage: http://www.oberhumer.com/opensource/lzo
+Description: Static libraries for liblzo
+
+Package: libmsgpack
+Version: 7.0.2
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 240
+Breaks: libmsgpack-dev
+Replaces: libmsgpack-dev
+Filename: pool/aarch64/libmsgpack_7.0.2_aarch64.deb
+Size: 26404
+MD5sum: 654de7546a61c19b273303bcf9be5dd1
+SHA1: 69a0057b7ee223b6e097b7e972bb3c5c2ebae5d2
+SHA256: 82e0f8a467fa107d04a20b927fd6120784d963215e30fce3c3d38703a508f5d3
+Homepage: https://github.com/msgpack/msgpack-c/
+Description: MessagePack implementation for C
+
+Package: libmsgpack-static
+Version: 7.0.2
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 64
+Depends: libmsgpack (= 7.0.2)
+Filename: pool/aarch64/libmsgpack-static_7.0.2_aarch64.deb
+Size: 10636
+MD5sum: 154c22a184447fd118fcf6bb7d2a66db
+SHA1: 4bc6881993642b192e59a178d5100a2cb3e270af
+SHA256: 3550c48d95bedd1b2ebda0f5ac9814dec62fd44917692a080744444b13915bcf
+Homepage: https://github.com/msgpack/msgpack-c/
+Description: Static libraries for libmsgpack
+
+Package: libpixman
+Version: 0.46.4-1
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 676
+Breaks: libpixman-dev
+Replaces: libpixman-dev
+Filename: pool/aarch64/libpixman_0.46.4-1_aarch64.deb
+Size: 159128
+MD5sum: 63fafbc3e679a8157edced732d8ed9fb
+SHA1: 6cbc1d4701bc0cdd1b85a238444f500ed96f292a
+SHA256: af79c72d3453046e86346c2133b91cb8a06ae3a7ecf369235636353c58243e97
+Homepage: https://pixman.org/
+Description: Low-level library for pixel manipulation
+
+Package: libpng
+Version: 1.6.59
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 524
+Depends: zlib
+Breaks: libpng-dev
+Replaces: libpng-dev
+Filename: pool/aarch64/libpng_1.6.59_aarch64.deb
+Size: 195952
+MD5sum: b5114341dd0e2ebd2dd72bb169fa1d2b
+SHA1: c4d6fa4be74d6af26a3c8cc08abe8d609a34a830
+SHA256: 61b68439ae5af577eaf48a0ff89947a74b7688f7fcf0238e9eaa69a92d33b88f
+Homepage: http://www.libpng.org/pub/png/libpng.html
+Description: Official PNG reference library
+
+Package: libpng-static
+Version: 1.6.59
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 336
+Depends: libpng (= 1.6.59)
+Filename: pool/aarch64/libpng-static_1.6.59_aarch64.deb
+Size: 87020
+MD5sum: b844b29512ea51bd1a356c277bb50908
+SHA1: 9032ef7a42193b049822ce66fd6cdff5175f90f1
+SHA256: 39024480da3a413ad4c3d3f1e86edec532e47dbfaa9fc78da225fda5d79a140c
+Homepage: http://www.libpng.org/pub/png/libpng.html
+Description: Static libraries for libpng
+
+Package: libpolly
+Version: 21.1.8-3
+Architecture: aarch64
+Maintainer: @finagolfin
+Installed-Size: 5832
+Depends: libllvm (= 21.1.8-3)
+Filename: pool/aarch64/libpolly_21.1.8-3_aarch64.deb
+Size: 1228128
+MD5sum: 4d3897055c1e2e59b6791f31f3da4c1f
+SHA1: ac0f38a3c5a893532077c437bcf9773ce71eaef5
+SHA256: e0392ed0deadfc8e66134876a14fa728dabb38a3aed210d6d0e01b4e0ae8710e
+Homepage: https://clang.llvm.org/
+Description: High-level loop and data-locality optimizer for clang
+
+Package: libpopt
+Version: 1.19-3
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 136
+Depends: libandroid-glob
+Breaks: libpopt-dev
+Replaces: libpopt-dev
+Filename: pool/aarch64/libpopt_1.19-3_aarch64.deb
+Size: 33640
+MD5sum: 9b7d95ba2472fa3d9ade9da86308ee62
+SHA1: 84fcb171973c275703b06501b324e075801ee82b
+SHA256: 0facc30aa9de669f38ac5cf2cd6a8f2bc10b5a1068316253e5289f2d4bdcc154
+Homepage: https://www.linuxfromscratch.org/blfs/view/svn/general/popt.html
+Description: Library for parsing cmdline parameters
+
+Package: libpopt-static
+Version: 1.19-3
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 88
+Depends: libpopt (= 1.19-3)
+Filename: pool/aarch64/libpopt-static_1.19-3_aarch64.deb
+Size: 18292
+MD5sum: 7ae798cab22fd50b58e3ddea03dfac1e
+SHA1: 6fe2506f59ded41f0288f8dc5301168cf3aa5645
+SHA256: f27df00c0dbc8274c797af8dd2951be8ddaac63436247094e76186aa84f67c41
+Homepage: https://www.linuxfromscratch.org/blfs/view/svn/general/popt.html
+Description: Static libraries for libpopt
+
+Package: libsodium
+Version: 1.0.22-1
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 724
+Breaks: libsodium-dev
+Replaces: libsodium-dev
+Filename: pool/aarch64/libsodium_1.0.22-1_aarch64.deb
+Size: 150860
+MD5sum: 7102766df3aba55389fcd8ac2ad665c6
+SHA1: 3caccb2b953338edaf48e462e2bda53341b1cd9d
+SHA256: 3f433c85733c1950d387b0e9815eba2ebff0d6ba4729dd60f5feeb9855fa21f0
+Homepage: https://libsodium.org/
+Description: Network communication, cryptography and signaturing library
+
+Package: libsodium-static
+Version: 1.0.22-1
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 648
+Depends: libsodium (= 1.0.22-1)
+Filename: pool/aarch64/libsodium-static_1.0.22-1_aarch64.deb
+Size: 150672
+MD5sum: ac33e855b6c5406c7e0a77c613f78c67
+SHA1: 6435f4f95ca7615c86b973da700e81d82c1047a3
+SHA256: 4c0b0e24dd429f9fbffb72c4b486c08029aded01159bfb858e2186b178a8d2d5
+Homepage: https://libsodium.org/
+Description: Static libraries for libsodium
+
+Package: libunibilium
+Version: 2.1.4
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 140
+Breaks: libunibilium-dev
+Replaces: libunibilium-dev
+Filename: pool/aarch64/libunibilium_2.1.4_aarch64.deb
+Size: 21876
+MD5sum: d3b53f0754da57221db86e871a91c329
+SHA1: 2b71a8d3e7c8ce683ff50dee831ed4bb229e9de4
+SHA256: ac657b6596da1ccd612aea24ce2d722d8677ad448c74f8fc744264c8bb5f1186
+Homepage: https://github.com/neovim/unibilium
+Description: Terminfo parsing library
+
+Package: libuv
+Version: 1.53.0
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 360
+Depends: libandroid-spawn
+Breaks: libuv-dev
+Replaces: libuv-dev
+Filename: pool/aarch64/libuv_1.53.0_aarch64.deb
+Size: 84072
+MD5sum: 9dbc09c0d7bb089c3556d263f1ae9936
+SHA1: 075707db5068a6ed6c0b2d2021005461a21be44d
+SHA256: eaf01af06e5bb7794ab239db918c549948100fdc06e7f3e0ca066dfae465047c
+Homepage: https://libuv.org
+Description: Support library with a focus on asynchronous I/O
+
+Package: libuv-static
+Version: 1.53.0
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 1596
+Depends: libuv (= 1.53.0)
+Filename: pool/aarch64/libuv-static_1.53.0_aarch64.deb
+Size: 295092
+MD5sum: 0fca54346cbc430a0ae219e649458e03
+SHA1: a7e5030b7669fc898cb3237297f28222c7a4202f
+SHA256: 70b394c7c5ed4142b98d0a37b3cfc234acbe470355ecdbf428db33be8a4fdbaf
+Homepage: https://libuv.org
+Description: Static libraries for libuv
+
+Package: libvterm
+Version: 1:0.3.3-2
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 176
+Breaks: libvterm-dev
+Replaces: libvterm-dev
+Filename: pool/aarch64/libvterm_1:0.3.3-2_aarch64.deb
+Size: 33072
+MD5sum: cfa558bf70ceb0a6da6b6358a7765691
+SHA1: a065ded10b357a586cc52cc8d3e37154236ad8f5
+SHA256: c38dda507206d8705447ad23eecfecfcf00d5b39f7f8975e6061017c33af84a6
+Homepage: https://www.leonerd.org.uk/code/libvterm/
+Description: Terminal emulator library
+
+Package: libx11
+Version: 1.8.14
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 13704
+Depends: libandroid-support, libxcb, xorgproto
+Recommends: xorg-xauth
+Filename: pool/aarch64/libx11_1.8.14_aarch64.deb
+Size: 1910300
+MD5sum: 2d78a432f4b66ae4e20c517ef9f0bad2
+SHA1: 439d73dab02c4de950cb61e86872d2b7d3848648
+SHA256: e1133e2ddf93cdcdef732131e0112e81d1801c142154f17e28631d11cc49ac66
+Homepage: https://xorg.freedesktop.org/
+Description: X11 client-side library
+
+Package: libx11-static
+Version: 1.8.14
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 2136
+Depends: libx11 (= 1.8.14)
+Filename: pool/aarch64/libx11-static_1.8.14_aarch64.deb
+Size: 568304
+MD5sum: 5be7fa327573137c4dde7b2dabc5ee0a
+SHA1: 1ce4434498024fbbc708efef56e79a180626dcc2
+SHA256: c7f4f8271462f71fda715a3e810f6d7f831c5017ae83066f64c8026b51fb33b4
+Homepage: https://xorg.freedesktop.org/
+Description: Static libraries for libx11
+
+Package: libxau
+Version: 1.0.12-2
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 128
+Filename: pool/aarch64/libxau_1.0.12-2_aarch64.deb
+Size: 9208
+MD5sum: 636cf32379d14457d6d0516122d564fe
+SHA1: efaa4e7215c3deb5ac2d112a9f9f6801caa953fb
+SHA256: 8e31f096528395386b9c9bf0e1379900ba3ff7196062187a7ecf27662b9bf941
+Homepage: https://xorg.freedesktop.org/
+Description: X11 authorisation library
+
+Package: libxcb
+Version: 1.17.0-1
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 12768
+Depends: libxau, libxdmcp
+Recommends: xorg-xauth
+Filename: pool/aarch64/libxcb_1.17.0-1_aarch64.deb
+Size: 916544
+MD5sum: 528c0274e85e82e6f1db2e6e976d037b
+SHA1: 3a8e3b335a2389640e92766da6a4757ff833a661
+SHA256: 865fef0010f8ccd26a254808edc8be9eae7a00661adf828ead3dece85587a80f
+Homepage: https://xcb.freedesktop.org/
+Description: X11 client-side library
+
+Package: libxcb-static
+Version: 1.17.0-1
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 1340
+Depends: libxcb (= 1.17.0-1)
+Filename: pool/aarch64/libxcb-static_1.17.0-1_aarch64.deb
+Size: 161996
+MD5sum: 7ee2845dd91a207793c34a464f20ff64
+SHA1: fd71ffbfb26bb421f93100c3b21ec6a43e35e07c
+SHA256: 7273ea86f739a015f1c144239e83b49d26245fa5c536dd5c444eb12ecd1b56a2
+Homepage: https://xcb.freedesktop.org/
+Description: Static libraries for libxcb
+
+Package: libxdmcp
+Version: 1.1.5-2
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 196
+Filename: pool/aarch64/libxdmcp_1.1.5-2_aarch64.deb
+Size: 24484
+MD5sum: 96c1e12a1a9a3b586fc1f3cac68dac64
+SHA1: 8dc8cbb323828476d2d0d1d032a21891cb9a5011
+SHA256: 68182c0dc3c3a14fbee40ec9605ed85c9d26ade4b75932c35c9778ad6a9102b3
+Homepage: https://xorg.freedesktop.org/
+Description: X11 Display Manager Control Protocol library
+
+Package: libxdmcp-static
+Version: 1.1.5-2
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 60
+Depends: libxdmcp (= 1.1.5-2)
+Filename: pool/aarch64/libxdmcp-static_1.1.5-2_aarch64.deb
+Size: 7952
+MD5sum: a4d0a086ed6bb801d5c997d5ca0234c2
+SHA1: 434890416834292ea7e427225e46e8dd70f24d7d
+SHA256: 29f7d812543bf41914c082e5cc4839b991e2bda27b042e6d16bd83646b94923e
+Homepage: https://xorg.freedesktop.org/
+Description: Static libraries for libxdmcp
+
+Package: libxext
+Version: 1.3.7
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 616
+Depends: libx11
+Filename: pool/aarch64/libxext_1.3.7_aarch64.deb
+Size: 98152
+MD5sum: 39d79ee3435f516d54f298917dc6592a
+SHA1: 4a94da595ed70df913a9108f202811de4c99a44d
+SHA256: 9969a118457a01e3c3d628d313a3ad30d6ccee1b138f3cbc17f5cfb89f133d26
+Homepage: https://xorg.freedesktop.org/
+Description: X11 miscellaneous extensions library
+
+Package: libxext-static
+Version: 1.3.7
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 156
+Depends: libxext (= 1.3.7)
+Filename: pool/aarch64/libxext-static_1.3.7_aarch64.deb
+Size: 25976
+MD5sum: a071dc58dd1719a0b26377f98baa621f
+SHA1: be1b4466606794129ee618c70993aefb4e38d388
+SHA256: 984ac002efa2c222a2ac4ac11581382326e99a3832fc795a81d224e5d5dc33aa
+Homepage: https://xorg.freedesktop.org/
+Description: Static libraries for libxext
+
+Package: libxft
+Version: 2.3.9-1
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 496
+Depends: fontconfig, freetype, libx11, libxrender
+Filename: pool/aarch64/libxft_2.3.9-1_aarch64.deb
+Size: 48084
+MD5sum: ea3286e06b5cc6cabd569c06b9aa7409
+SHA1: fa9c8156448ee0466d284b64498346bae9fbb8e2
+SHA256: 6de79b4edf74b69069516db98cb6d199229044f9654c031fb08cff77d6f59aa0
+Homepage: https://xorg.freedesktop.org/
+Description: FreeType-based font drawing library for X
+
+Package: libxft-static
+Version: 2.3.9-1
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 164
+Depends: libxft (= 2.3.9-1)
+Filename: pool/aarch64/libxft-static_2.3.9-1_aarch64.deb
+Size: 36488
+MD5sum: 823c629ec43c0204dbe171dd7ae687d5
+SHA1: ce213e415019fc18230d85baae8c562daf7818bf
+SHA256: 729536225612a4a2c8228891436dfec9608a7fb5cd643125932a1684ed312b5a
+Homepage: https://xorg.freedesktop.org/
+Description: Static libraries for libxft
+
+Package: libxrender
+Version: 0.9.13
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 164
+Depends: libx11
+Filename: pool/aarch64/libxrender_0.9.13_aarch64.deb
+Size: 24768
+MD5sum: 3d3db9778a800961afd619c9dddb0ace
+SHA1: 3a4d054190b76f999ad3c6c416b621274a692587
+SHA256: 569fd987ea931877d54cc5dcadc16478508f64617fffa88c3b9d59cad70ad735
+Homepage: https://xorg.freedesktop.org/
+Description: X Rendering Extension client library
+
+Package: libxss
+Version: 1.2.5
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 144
+Depends: libx11, libxau, libxcb, libxdmcp, libxext
+Filename: pool/aarch64/libxss_1.2.5_aarch64.deb
+Size: 12048
+MD5sum: c496bbe44dc78b2c276e543d4024530b
+SHA1: d8d2ff4f1ba987401c638f40f3c4da0e32298d23
+SHA256: d8eb7f31eb7fe65d2636c3017c2f51fb93e664ae7d7d7f6134cd2fa9287b70b5
+Homepage: https://xorg.freedesktop.org/
+Description: X11 Screen Saver extension library
+
+Package: libxss-static
+Version: 1.2.5
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 44
+Depends: libxss (= 1.2.5)
+Filename: pool/aarch64/libxss-static_1.2.5_aarch64.deb
+Size: 4416
+MD5sum: 753f3658733294deba3ccd783df14010
+SHA1: f31c7b3e7a1c5d302943c077b06f98733969077e
+SHA256: 30db0263e3ce181edb169d7a0b530a172be22b2589a3f74f6682668bfed98ddb
+Homepage: https://xorg.freedesktop.org/
+Description: Static libraries for libxss
+
+Package: libyaml
+Version: 0.2.7
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 208
+Breaks: libyaml-dev
+Replaces: libyaml-dev
+Filename: pool/aarch64/libyaml_0.2.7_aarch64.deb
+Size: 46996
+MD5sum: 5b2407ac5ef5332c3ad2cdc6af27a1e1
+SHA1: ea5c50af69d06820e6646453ea0d9729a6aa8279
+SHA256: 330f2d3ac1d417b9d326b98d8959ba59cc370337b360aa3465cb3cc452344ec2
+Homepage: https://pyyaml.org/wiki/LibYAML
+Description: LibYAML is a YAML 1.1 parser and emitter written in C
+
+Package: libyaml-static
+Version: 0.2.7
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 188
+Depends: libyaml (= 0.2.7)
+Filename: pool/aarch64/libyaml-static_0.2.7_aarch64.deb
+Size: 43332
+MD5sum: d92685ed4cd55d98cc912dcb74544739
+SHA1: 2aea0b8329c9b2f7c42331466077f3b294691cb9
+SHA256: 09d57c3ffeaadb4a479b5a3a141087f84c577930d238a59db59d01bfebdabb63
+Homepage: https://pyyaml.org/wiki/LibYAML
+Description: Static libraries for libyaml
+
+Package: lldb
+Version: 21.1.8-3
+Architecture: aarch64
+Maintainer: @finagolfin
+Installed-Size: 26672
+Depends: clang, libandroid-spawn, libc++, libedit, libxml2, python, ncurses-ui-libs, libllvm (= 21.1.8-3)
+Breaks: lldb-dev, lldb-static
+Replaces: lldb-dev, lldb-static
+Filename: pool/aarch64/lldb_21.1.8-3_aarch64.deb
+Size: 5442288
+MD5sum: 69f004c14b00b6a15ef044ab5f797bf4
+SHA1: cfbfe605f9ed31e34d956927236931b577c2864f
+SHA256: c2c62210ec2c95d59e56f99c5bc1574e6ee40e2b1d4631be0f1be8b16d0974ff
+Homepage: https://clang.llvm.org/
+Description: LLVM-based debugger
+
+Package: llvm-tools
+Version: 21.1.8-3
+Architecture: aarch64
+Maintainer: @finagolfin
+Installed-Size: 13036
+Depends: libc++, ncurses, zlib, zstd
+Breaks: libllvm (<< 16.0.0)
+Replaces: libllvm (<< 16.0.0)
+Filename: pool/aarch64/llvm-tools_21.1.8-3_aarch64.deb
+Size: 2383696
+MD5sum: 603440094b1391f6092e38742171d9ea
+SHA1: abb9cd8c0dd52c80cbb18bb57680375f00a1d5a5
+SHA256: e81c307a24cfd8a3c45ef29a2e36a2822faf00e675c6e3d906bd0a5e841c1b6e
+Homepage: https://clang.llvm.org/
+Description: LLVM Development Tools
+
+Package: lua-lpeg
+Version: 1.1.0-6
+Architecture: aarch64
+Maintainer: Joshua Kahn <tom@termux.dev>
+Installed-Size: 156
+Depends: lua55
+Filename: pool/aarch64/lua-lpeg_1.1.0-6_aarch64.deb
+Size: 26560
+MD5sum: 3f283b125f1a52ea92dfb7a8181535f6
+SHA1: 78e3376837142f6882d7acddb7544fcf7b88b6a6
+SHA256: 7aae803a1095b60aa0c1c8608d41b5ca0abf5a1592762c933d168e727caeed06
+Homepage: https://www.inf.puc-rio.br/~roberto/lpeg
+Description: Pattern-matching library for Lua 5.5
+
+Package: lua51
+Version: 5.1.5-10
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 752
+Breaks: liblua51
+Replaces: liblua51
+Filename: pool/aarch64/lua51_5.1.5-10_aarch64.deb
+Size: 117936
+MD5sum: 1e53c7e23c465927931bb9988e46feca
+SHA1: fadaaea3239911eac983e7e5fd1c2f9004e5f42b
+SHA256: 6bf22ffcb41242ef67c2c7acdd53256272b211209d45286e81b13fdfa3d93c11
+Homepage: https://www.lua.org
+Description: Lua scripting language 5.1.x
+
+Package: lua51-lpeg
+Version: 1.1.0-6
+Architecture: aarch64
+Maintainer: Joshua Kahn <tom@termux.dev>
+Installed-Size: 104
+Depends: lua51
+Filename: pool/aarch64/lua51-lpeg_1.1.0-6_aarch64.deb
+Size: 21548
+MD5sum: ef797d3c89154d57edf54773d5fc5add
+SHA1: 8210769451ca5fb67a530bb42719e72e9a525631
+SHA256: 3efaf4d9a914ffe780d0b5d3bb71cd034cf34cb127cfc92db04b0aaaefd13b4a
+Homepage: https://www.inf.puc-rio.br/~roberto/lpeg
+Description: Pattern-matching library for Lua 5.1
+
+Package: lua51-static
+Version: 5.1.5-10
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 720
+Depends: lua51 (= 5.1.5-10)
+Filename: pool/aarch64/lua51-static_5.1.5-10_aarch64.deb
+Size: 89820
+MD5sum: 1e7ecfd83963cbcd85596fa0ab7e8699
+SHA1: 7b8fee79e4fa95bfc51ea0d678fc67c1d3fcf109
+SHA256: 2ac95cebdbd1639fc72aacade549f46c070f823d925519536f70b367e1810f7c
+Homepage: https://www.lua.org
+Description: Static libraries for lua51
+
+Package: lua52
+Version: 5.2.4-19
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 820
+Breaks: liblua52-dev, liblua52
+Replaces: liblua52-dev, liblua52
+Filename: pool/aarch64/lua52_5.2.4-19_aarch64.deb
+Size: 130800
+MD5sum: a6d9feb67213d0a219bf7d50350c45f1
+SHA1: fee035438850d54455b987d5d74133478e76fd1f
+SHA256: c9cbf82ae6a5c46dc9103adc8ea59f0bfef0edf482e20dc8f873d5911b8be0c1
+Homepage: https://www.lua.org
+Description: Lua scripting language 5.2.x
+
+Package: lua52-lpeg
+Version: 1.1.0-6
+Architecture: aarch64
+Maintainer: Joshua Kahn <tom@termux.dev>
+Installed-Size: 104
+Depends: lua52
+Filename: pool/aarch64/lua52-lpeg_1.1.0-6_aarch64.deb
+Size: 21592
+MD5sum: d758cf7dbe4a2127ab6199de2117ce23
+SHA1: bd9ab417b8d2bf55ebc08d4a55d64616f458bfa7
+SHA256: 9719fa4e69bfb9565c5dd0d7e28b3911f732ddb35df1a808fd885d5699fbdff2
+Homepage: https://www.inf.puc-rio.br/~roberto/lpeg
+Description: Pattern-matching library for Lua 5.2
+
+Package: lua52-static
+Version: 5.2.4-19
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 804
+Depends: lua52 (= 5.2.4-19)
+Filename: pool/aarch64/lua52-static_5.2.4-19_aarch64.deb
+Size: 104860
+MD5sum: f59ef7bfeeb3a4e6e0f40e0e75507ad6
+SHA1: 9ac1837c7720973e5689838fa494b12ed3b5a23f
+SHA256: e684296a8f05b7e4a7753416aacc05b9cc419dbe740cb139b41aa0a1e4ffcf5d
+Homepage: https://www.lua.org
+Description: Static libraries for lua52
+
+Package: lua53
+Version: 5.3.6-10
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 904
+Breaks: liblua-dev, liblua53
+Replaces: liblua-dev, liblua53
+Filename: pool/aarch64/lua53_5.3.6-10_aarch64.deb
+Size: 144900
+MD5sum: 9775c71b36f67065fa547bdee2378e83
+SHA1: 6764f11edd7ddbd49526451c328e35e49f90ab6d
+SHA256: 94bde929f4c7ba21d5998e358d0b4fe9a0d55607be3316a0d69f595e905446f7
+Homepage: https://www.lua.org/
+Description: Lua scripting language 5.3.x
+
+Package: lua53-lpeg
+Version: 1.1.0-6
+Architecture: aarch64
+Maintainer: Joshua Kahn <tom@termux.dev>
+Installed-Size: 108
+Depends: lua53
+Filename: pool/aarch64/lua53-lpeg_1.1.0-6_aarch64.deb
+Size: 21792
+MD5sum: 70593a34fc2ec1c1491436dcd126dc1d
+SHA1: 6c83f1f5dc063390777f71804ee465a7b02bfce7
+SHA256: 0b36a4984940d3dfeac6df0bc54703084ab4dc2b81a3c7fd78caf56b482e61c6
+Homepage: https://www.inf.puc-rio.br/~roberto/lpeg
+Description: Pattern-matching library for Lua 5.3
+
+Package: lua53-static
+Version: 5.3.6-10
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 896
+Depends: lua53 (= 5.3.6-10)
+Filename: pool/aarch64/lua53-static_5.3.6-10_aarch64.deb
+Size: 117400
+MD5sum: 59cc7e0ee9ea95d9b4673fcbea202d1e
+SHA1: 5ac9f1cb1fc0e502b65b49cc378d092e7dd361e0
+SHA256: 6e278d883194046229e599fa81e274f66f4cafa0e45808d135bcd8d3b12a1d00
+Homepage: https://www.lua.org/
+Description: Static libraries for lua53
+
+Package: lua54
+Version: 5.4.9
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 1016
+Breaks: liblua-dev, liblua54
+Replaces: liblua-dev, liblua54
+Filename: pool/aarch64/lua54_5.4.9_aarch64.deb
+Size: 161756
+MD5sum: 6285478a6d514abb0816dc4f4d4e097d
+SHA1: a40c5a29f41ee359fe5157eaca3f2657cd848e32
+SHA256: 889764c7caeb60fab527ee5351a65a28401cd3bf46f565c519cd3a601e6c2b64
+Homepage: https://www.lua.org/
+Description: Lua scripting language 5.4.x
+
+Package: lua54-lpeg
+Version: 1.1.0-6
+Architecture: aarch64
+Maintainer: Joshua Kahn <tom@termux.dev>
+Installed-Size: 108
+Depends: lua54
+Filename: pool/aarch64/lua54-lpeg_1.1.0-6_aarch64.deb
+Size: 21856
+MD5sum: 478141702dc2d54c8222d1e6c43170ff
+SHA1: b80bb72318bc2ab15588b2e2d622cefa13f98c30
+SHA256: dae84077d2380a03a04f0e9ce3c87c41804d92891f0cdc61357156246f062919
+Homepage: https://www.inf.puc-rio.br/~roberto/lpeg
+Description: Pattern-matching library for Lua 5.4
+
+Package: lua54-static
+Version: 5.4.9
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 988
+Depends: lua54 (= 5.4.9)
+Filename: pool/aarch64/lua54-static_5.4.9_aarch64.deb
+Size: 131788
+MD5sum: c4d797ab4334217fb6220d132de93fbd
+SHA1: 359f9af86d2381467bd84ccb1e0e89d7c8ca8119
+SHA256: 632483cb26f1aea1a8abe44680047d291d5f5e25f1461a94f168f249581abac0
+Homepage: https://www.lua.org/
+Description: Static libraries for lua54
+
+Package: lua55
+Version: 5.5.1-1
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 1088
+Breaks: liblua-dev, liblua55
+Replaces: liblua-dev, liblua55
+Filename: pool/aarch64/lua55_5.5.1-1_aarch64.deb
+Size: 182416
+MD5sum: b6560314fdc760b61d80e6b812bfb83c
+SHA1: 7b8832b468f7bd9c689f4304ffb8c6dcc2ffabec
+SHA256: 86083e71645ca15b118aff54df66464286b137e8f5dbc8eebf719ac17c3a8d35
+Homepage: https://www.lua.org/
+Description: Lua scripting language 5.5.x
+
+Package: lua55-static
+Version: 5.5.1-1
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 1032
+Depends: lua55 (= 5.5.1-1)
+Filename: pool/aarch64/lua55-static_5.5.1-1_aarch64.deb
+Size: 141612
+MD5sum: aa4480dd60b918cfad56a67618b25c3d
+SHA1: da1cbeec9ff5db9a2a5dba2fe5b99e20fdaf8762
+SHA256: 62e6f58f075daad217c344b4b1956c1d69a96e83cb57cb91a1326b0b9c47d962
+Homepage: https://www.lua.org/
+Description: Static libraries for lua55
+
+Package: luajit
+Version: 1:2.1.1795877850+gb82d612
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 1356
+Breaks: libluajit-dev, libluajit
+Replaces: libluajit-dev, libluajit
+Filename: pool/aarch64/luajit_1:2.1.1795877850+gb82d612_aarch64.deb
+Size: 293664
+MD5sum: 01cfac437560e60b79c34b4e53d469ce
+SHA1: d5f7a3bcc1a30ec2e130e60bdee60c04025375d0
+SHA256: 84466b516e445f1e0a2be42e7bf3ee2d57716063ffbe909f55d1bf8b7ab17839
+Homepage: https://luajit.org/
+Description: Just-In-Time Compiler for Lua
+
+Package: luajit-static
+Version: 1:2.1.1795877850+gb82d612
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 696
+Depends: luajit (= 1:2.1.1795877850+gb82d612)
+Filename: pool/aarch64/luajit-static_1:2.1.1795877850+gb82d612_aarch64.deb
+Size: 226160
+MD5sum: beccc19c014a5a69d0a090e8c0205832
+SHA1: bf1b12b8f22b2e3229db768b36398337ecd2d294
+SHA256: 4d242f7a650ca01666adb41c3b248ab739a5923d04fef79881fcaf304e6ac2f3
+Homepage: https://luajit.org/
+Description: Static libraries for luajit
+
+Package: luv
+Version: 1.53.0-1-0
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 292
+Depends: libuv, luajit
+Filename: pool/aarch64/luv_1.53.0-1-0_aarch64.deb
+Size: 51852
+MD5sum: ef30e7d3d9af9cec6981d23f35ce7048
+SHA1: 22c8c767c84566f878e39a4cb037b32e91e4f59f
+SHA256: c3d92f98f92744eedc83ecdd4bb029ff9eb6900968399e2263aa759969f5725f
+Homepage: https://github.com/luvit/luv
+Description: Bare libuv bindings for lua
+
+Package: m4
+Version: 1.4.21
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 716
+Filename: pool/aarch64/m4_1.4.21_aarch64.deb
+Size: 203720
+MD5sum: aa1726c21825c2fd1eee20e706025eec
+SHA1: eabb82f238688c36eebc3c749f555781e008539b
+SHA256: 6d5ac1580a2eb483f0f38a073d67e386cc0b334c006bc7327ab300644c7d5bb0
+Homepage: https://www.gnu.org/software/m4/m4.html
+Description: Traditional Unix macro processor
+
+Package: mandoc
+Version: 1.14.6-8
+Architecture: aarch64
+Maintainer: Joshua Kahn <tom@termux.dev>
+Installed-Size: 908
+Depends: less, libandroid-glob, zlib
+Breaks: man
+Replaces: man
+Provides: man
+Filename: pool/aarch64/mandoc_1.14.6-8_aarch64.deb
+Size: 277188
+MD5sum: 33775a2c6434020b2f61658434f11ca5
+SHA1: 8e4781b823e2a64e762c03c09b389ddf4c8dc6c3
+SHA256: 62a953dbe388a3b332ae39c3e77e749e755262a40e425dd994f3e44677947c15
+Homepage: https://mdocml.bsd.lv/
+Description: Man page viewer from the mandoc toolset
+
+Package: mlir
+Version: 21.1.8-3
+Architecture: aarch64
+Maintainer: @finagolfin
+Installed-Size: 269192
+Depends: libc++, ncurses, libllvm (= 21.1.8-3)
+Filename: pool/aarch64/mlir_21.1.8-3_aarch64.deb
+Size: 29988296
+MD5sum: c40a282556c439db1b859281a92aefb6
+SHA1: 9490c3b07eb9a05113810c0fc48b9c7150a7caba
+SHA256: 88480de06840365af357891b4280f1f1df4611ee3241d98ab38d18e6d85e5b3f
+Homepage: https://clang.llvm.org/
+Description: A Multi-Level Intermediate Representation for compilers from LLVM
+
+Package: ncdu
+Version: 1.24.1-1
+Architecture: aarch64
+Maintainer: Joshua Kahn <tom@termux.dev>
+Installed-Size: 136
+Depends: libandroid-support, ncurses
+Conflicts: ncdu2
+Breaks: ncdu2
+Filename: pool/aarch64/ncdu_1.24.1-1_aarch64.deb
+Size: 37620
+MD5sum: 0c060b5638846ff07b58236344bc16e0
+SHA1: a383b17322ed85131d155db3bd8e52e706800a5f
+SHA256: 7db61c3c2500e396d3ca1d490c4e2b33d7dac76c84cc30ef32df5731d2f18fb3
+Homepage: https://dev.yorhel.nl/ncdu
+Description: Disk usage analyzer
+
+Package: neovim
+Version: 0.13.0
+Architecture: aarch64
+Maintainer: Joshua Kahn <tom@termux.dev>
+Installed-Size: 34008
+Depends: libandroid-support, libiconv, libmsgpack, libunibilium, libuv, libvterm (>= 1:0.3-0), lua51-lpeg, luajit, luv, tree-sitter, tree-sitter-parsers, utf8proc
+Conflicts: neovim-nightly
+Breaks: neovim-nightly
+Filename: pool/aarch64/neovim_0.13.0_aarch64.deb
+Size: 6290184
+MD5sum: aadc9b129dce0e595f80381b88a4b6b3
+SHA1: e4ae15941af9f40da253b6804bc78116afc53d4c
+SHA256: 98d284434a824212601a486271ef6fa019be765a2cab2f36ae5fafee4f50d6ac
+Homepage: https://neovim.io/
+Description: Ambitious Vim-fork focused on extensibility and agility (nvim)
+
+Package: nodejs
+Version: 26.14.0
+Architecture: aarch64
+Maintainer: Yaksh Bariya <thunder-coding@termux.dev>
+Installed-Size: 51172
+Depends: libc++, openssl, c-ares, libicu, libsqlite, zlib, libffi
+Recommends: npm
+Suggests: clang, make, pkg-config, python
+Conflicts: nodejs-lts, nodejs-current
+Breaks: nodejs-dev
+Replaces: nodejs-current, nodejs-dev
+Filename: pool/aarch64/nodejs_26.14.0_aarch64.deb
+Size: 10593296
+MD5sum: a433696a548152b43615f104d4603385
+SHA1: 4b2a2019b045cf0f10c7c9ffc4350d53b64867fe
+SHA256: a439ec336fc343b6cd9a8546f2f4f5a9858d97a98a1ed352bdc7b5f9721f07cd
+Homepage: https://nodejs.org/
+Description: Open Source, cross-platform JavaScript runtime environment
+
+Package: nodejs-lts
+Version: 24.23.0
+Architecture: aarch64
+Maintainer: Yaksh Bariya <thunder-coding@termux.dev>
+Installed-Size: 48032
+Depends: libc++, openssl, c-ares, libicu, libsqlite, zlib
+Recommends: npm
+Suggests: clang, make, pkg-config, python
+Conflicts: nodejs, nodejs-current
+Breaks: nodejs-dev
+Replaces: nodejs-current, nodejs-dev
+Filename: pool/aarch64/nodejs-lts_24.23.0_aarch64.deb
+Size: 10031596
+MD5sum: 6b11359d8a5447bdc6b478a875549faf
+SHA1: 6751903760b4992a771c76787f5c8f74c3b671b2
+SHA256: e08cae24cad4265c6b5137123e22180dc1ae4ba628cd01ac3ff61cf87541fe06
+Homepage: https://nodejs.org/
+Description: Open Source, cross-platform JavaScript runtime environment
+
+Package: oniguruma
+Version: 6.9.10-1
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 692
+Filename: pool/aarch64/oniguruma_6.9.10-1_aarch64.deb
+Size: 136584
+MD5sum: f9dee8aaaa980d702cebe6b291669c56
+SHA1: cd417824c13ee0756dfe13412a9cdf4f6646683d
+SHA256: dbaa06fdacf44df9de490cbca383e808e137e5f76f538b72d40b45d4988f36ad
+Homepage: https://github.com/kkos/oniguruma
+Description: Regular expressions library
+
+Package: oniguruma-static
+Version: 6.9.10-1
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 820
+Depends: oniguruma (= 6.9.10-1)
+Filename: pool/aarch64/oniguruma-static_6.9.10-1_aarch64.deb
+Size: 143608
+MD5sum: 35bb2dcdc67f5fe86ad4b447e47f790e
+SHA1: 26725e3360707a1430689a87473401fcf832278e
+SHA256: 2e826aa656ddc5c260e3ab20230076cc1c0b23af9e93196785fd3bf4c390db9d
+Homepage: https://github.com/kkos/oniguruma
+Description: Static libraries for oniguruma
+
+Package: python-tkinter
+Version: 9.1.0-1
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 2704
+Depends: python, tk (= 9.1.0-1)
+Breaks: python (<< 3.11.1-3)
+Replaces: python (<< 3.11.1-3)
+Filename: pool/aarch64/python-tkinter_9.1.0-1_aarch64.deb
+Size: 521504
+MD5sum: 2b2db0dc9983fc96e8fa05f350c5b302
+SHA1: f302ec9d7e1febb43d72e9d13fa6a7f7143c2a91
+SHA256: 4909b6588caedae4a09b2f779f2d982f490bd325f7cf6c45b81cef8c1e2ce1ad
+Homepage: https://tcl.sourceforge.net/
+Description: Tkinter support for Python 3
+
+Package: python-xcbgen
+Version: 1.17.0-4
+Architecture: all
+Maintainer: @termux
+Installed-Size: 132
+Depends: xcb-proto (= 1.17.0-4)
+Recommends: python
+Breaks: xcb-proto (<< 1.15.2)
+Replaces: xcb-proto (<< 1.15.2)
+Filename: pool/aarch64/python-xcbgen_1.17.0-4_all.deb
+Size: 15204
+MD5sum: 7ab34fbd154e0115b4ba43563d2dfe52
+SHA1: 066b710a2bd8324e23fe03f80e4b015e60060653
+SHA256: af865d9eb9a32deffe3825e3f8a57d0c5066e91505c4cbf333902f940d80c345
+Homepage: https://xcb.freedesktop.org/
+Description: The xcbgen Python module
+
+Package: ripgrep
+Version: 16.0.0
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 5072
+Depends: pcre2
+Recommends: brotli, lz4
+Filename: pool/aarch64/ripgrep_16.0.0_aarch64.deb
+Size: 1238464
+MD5sum: 9d33cd9f27e2c99eb649ec678856b091
+SHA1: 0a72f6a5cb0d2fbb35b1051782e73fe2c17ba603
+SHA256: 6257c6ed8e209dad09c429b8071dd0bfed0871ecc0eb7b7cc0869d16d1311ef4
+Homepage: https://github.com/BurntSushi/ripgrep
+Description: Search tool like grep and The Silver Searcher
+
+Package: rsync
+Version: 3.5.2
+Architecture: aarch64
+Maintainer: Joshua Kahn <tom@termux.dev>
+Installed-Size: 676
+Depends: libiconv, libidn2, liblz4, libpopt, openssh | dropbear, openssl, openssl-tool, xxhash, zlib, zstd
+Filename: pool/aarch64/rsync_3.5.2_aarch64.deb
+Size: 313656
+MD5sum: 033119293fd2d82abd3f7535eeecc83f
+SHA1: 339328f9bc5054497e0d92560870c8e26ecb269e
+SHA256: e4ce9156e4ff8cfff4ce6ae7ce6c16d3d364c706bc4c5adf7aa5ae237e70e1c0
+Homepage: https://rsync.samba.org/
+Description: Fast incremental file transfer utility
+
+Package: ruby
+Version: 4.0.10-2
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 46192
+Depends: libandroid-execinfo, libandroid-support, libffi, libgmp, readline, openssl, libyaml, zlib
+Recommends: clang, make, pkg-config, resolv-conf
+Breaks: ruby-dev
+Replaces: ruby-dev
+Filename: pool/aarch64/ruby_4.0.10-2_aarch64.deb
+Size: 9746036
+MD5sum: 822dd5a18dbd7f16ec6662f25141a073
+SHA1: 23734dff23dc0c36e3045aab0f0a39afd6186925
+SHA256: 037061e49db2f4424dc78b49afb24f619d97e194f80281254ec93ea3e71fd471
+Homepage: https://www.ruby-lang.org/
+Description: Dynamic programming language with a focus on simplicity and productivity
+
+Package: ruby-ri
+Version: 4.0.10-2
+Architecture: all
+Maintainer: @termux
+Installed-Size: 64052
+Depends: ruby (= 4.0.10-2)
+Filename: pool/aarch64/ruby-ri_4.0.10-2_all.deb
+Size: 1696464
+MD5sum: 77ae1018660ebecc0b006cbf3e930fe4
+SHA1: 2c8c7552f4fb1109ffe2cf49571a823ba28e07c6
+SHA256: 0ed17a48870db44349b07950661c56aa757aa9102ff991ae2ce15cb43119c025
+Homepage: https://www.ruby-lang.org/
+Description: Ruby documentation index
+
+Package: serf
+Version: 1.3.10-2
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 232
+Depends: apr, apr-util, openssl, zlib
+Breaks: serf-dev
+Replaces: serf-dev
+Filename: pool/aarch64/serf_1.3.10-2_aarch64.deb
+Size: 47848
+MD5sum: 990db3647e868d6bdd6e7103b34a7160
+SHA1: f4a2aa1844f5e0a7f43eb672e34ff5437caf2903
+SHA256: 6c213269722b0ae2182d19df99ec1fc7e0fb8e5e8988db3d8a31fcee9b1cc6ac
+Homepage: https://serf.apache.org/
+Description: High performance C-based HTTP client library
+
+Package: serf-static
+Version: 1.3.10-2
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 216
+Depends: serf (= 1.3.10-2)
+Filename: pool/aarch64/serf-static_1.3.10-2_aarch64.deb
+Size: 39280
+MD5sum: e84d4776feceeea2b050c6199b95a4ad
+SHA1: 37ee83498086957c477e3af7429808435752f4cc
+SHA256: c8536bfca1c0271c2d6526523c079725c377e8cf35b07b1d75d06b2ee475fb48
+Homepage: https://serf.apache.org/
+Description: Static libraries for serf
+
+Package: subversion
+Version: 1.15.0-1
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 6208
+Depends: apr, apr-util, serf, libexpat, libsqlite, liblz4, utf8proc, zlib, libmagic
+Breaks: subversion-dev
+Replaces: subversion-dev
+Filename: pool/aarch64/subversion_1.15.0-1_aarch64.deb
+Size: 1399828
+MD5sum: bfa0b5a7df8a3d493fada21045919291
+SHA1: 3afce3e4d3da5dcd90559b3b609ecdab7761cfaf
+SHA256: 452b09f5955ac47a7ddb593d1e13ddf5069451f57e34cfc7f097596ef1d2a4e3
+Homepage: https://subversion.apache.org
+Description: Centralized version control system characterized by its simplicity
+
+Package: subversion-perl
+Version: 1.15.0-1
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 3748
+Depends: perl, subversion (= 1.15.0-1)
+Filename: pool/aarch64/subversion-perl_1.15.0-1_aarch64.deb
+Size: 791752
+MD5sum: b7d2a096d0ee2db6a77ee2c355aeb82c
+SHA1: e8c63c203dadc62bb1e9137e7497958a4875c72a
+SHA256: 82331bc81e32a6309f2dc5dcb7394c1e89b27f6ec6fbf3663840dd142e9dbfca
+Homepage: https://subversion.apache.org
+Description: Perl interface to Subversion
+
+Package: subversion-perl-static
+Version: 1.15.0-1
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 92
+Depends: subversion-perl, subversion (= 1.15.0-1)
+Filename: pool/aarch64/subversion-perl-static_1.15.0-1_aarch64.deb
+Size: 15884
+MD5sum: e8c9d207d7d741cd72b80d98a9a25668
+SHA1: 893239dee5f100669cd3d46db781562a30747fb7
+SHA256: c275ab69f7f98cc7561c7f4a06e361b6ed93921b177d1d0d27c2f6644d65d892
+Homepage: https://subversion.apache.org
+Description: Static libraries for subversion-perl
+
+Package: subversion-static
+Version: 1.15.0-1
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 5764
+Depends: subversion (= 1.15.0-1)
+Filename: pool/aarch64/subversion-static_1.15.0-1_aarch64.deb
+Size: 1145852
+MD5sum: 415a67d66fbe3566607eb34c8affba79
+SHA1: 2738febf3c84b954f548e08d314d01bbb707875e
+SHA256: 24cade8bf43a3d2c005cfd3db4e71cba5fb9e1df021112e09196f252e1e1eb7d
+Homepage: https://subversion.apache.org
+Description: Static libraries for subversion
+
+Package: tk
+Version: 9.1.0-1
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 6964
+Depends: fontconfig, harfbuzz, libx11, libxft, libxss, tcl
+Filename: pool/aarch64/tk_9.1.0-1_aarch64.deb
+Size: 2198064
+MD5sum: a35e13b484aec492480a63dd12ea6643
+SHA1: 307add634d3f9b8a492a60d08da2c31ab843539f
+SHA256: 4c9cf4b33d1012bb5dac793e630fdebb100927d20704092045f35462e2446e5d
+Homepage: https://tcl.sourceforge.net/
+Description: A windowing toolkit for use with tcl
+
+Package: tmux
+Version: 3.8a
+Architecture: aarch64
+Maintainer: Joshua Kahn <tom@termux.dev>
+Installed-Size: 1384
+Depends: ncurses, libevent, libandroid-support, libandroid-glob, utf8proc
+Filename: pool/aarch64/tmux_3.8a_aarch64.deb
+Size: 450196
+MD5sum: 4f1a5d58a48d31f0ef60de9c7e4aba15
+SHA1: ffa3789398bc4b8139b05f70e47bafd59c2f1eaa
+SHA256: 3dc64c2a281d4e568322aa645c75a567608439ac451a7b7e1e5636ca7963a8f0
+Homepage: https://tmux.github.io/
+Description: Terminal multiplexer
+
+Package: tree
+Version: 2.3.2
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 140
+Depends: libandroid-support
+Filename: pool/aarch64/tree_2.3.2_aarch64.deb
+Size: 35980
+MD5sum: f9a2112986db0022de9161f738f5843a
+SHA1: d1b7ac80f262a312c8bf38ba634ae8560e04a539
+SHA256: 60d0a1f1aa7bbbc88351eac9abb379a145b157bdad88bf8225faa73306faee70
+Homepage: https://gitlab.com/OldManProgrammer/unix-tree
+Description: Recursive directory lister producing a depth indented listing of files
+
+Package: tree-sitter
+Version: 0.27.2
+Architecture: aarch64
+Maintainer: Joshua Kahn <tom@termux.dev>
+Installed-Size: 8924
+Breaks: libtreesitter
+Replaces: libtreesitter
+Filename: pool/aarch64/tree-sitter_0.27.2_aarch64.deb
+Size: 2485964
+MD5sum: 5cf7cc254483b95707a90d63e8c2b537
+SHA1: 6d7bc7de36241cd708f1f6ea231e20ece9aa3292
+SHA256: 2eda35f30a78a499129cfbc66c6941a4630566e81fd5544c17bccbc7be6412aa
+Homepage: https://tree-sitter.github.io/
+Description: An incremental parsing system for programming tools
+
+Package: tree-sitter-c
+Version: 0.24.2-1
+Architecture: aarch64
+Maintainer: Joshua Kahn <tom@termux.dev>
+Installed-Size: 716
+Filename: pool/aarch64/tree-sitter-c_0.24.2-1_aarch64.deb
+Size: 49400
+MD5sum: a83691aaaf2fcee3194a00365a8128f5
+SHA1: 6bd0edfd4b6c2ab8f1a4333730b773e3fd7c2906
+SHA256: ebd0b156c7e4acdecda47f177a9e72001921836cdf4706829c95ffb5e3aba5b7
+Homepage: https://github.com/tree-sitter/tree-sitter-c
+Description: C grammar for tree-sitter
+
+Package: tree-sitter-lua
+Version: 0.5.0-2
+Architecture: aarch64
+Maintainer: Joshua Kahn <tom@termux.dev>
+Installed-Size: 156
+Filename: pool/aarch64/tree-sitter-lua_0.5.0-2_aarch64.deb
+Size: 14020
+MD5sum: 88703558f51bf15363e5b72d2e9d2bba
+SHA1: 6eeaa86f409a2aed394cb3f2d3fe7927b1bc44ec
+SHA256: 10bb9670c6f82606dda31d0d537794a4770eb991e124b0fb6979e6b73a901fde
+Homepage: https://github.com/tree-sitter-grammars/tree-sitter-lua
+Description: Lua grammar for tree-sitter
+
+Package: tree-sitter-markdown
+Version: 0.5.4
+Architecture: aarch64
+Maintainer: Joshua Kahn <tom@termux.dev>
+Installed-Size: 820
+Filename: pool/aarch64/tree-sitter-markdown_0.5.4_aarch64.deb
+Size: 87980
+MD5sum: 1aa9182e322c899f3c9beb4a6d491b3f
+SHA1: eca36a05b2a09548083b615c38a12e00be481f66
+SHA256: ee2d0a1ab18b67853f268825afe1a9c1242d3e9db861b3f013fd97a3d1ed4619
+Homepage: https://github.com/tree-sitter-grammars/tree-sitter-markdown
+Description: Markdown grammar for tree-sitter
+
+Package: tree-sitter-parsers
+Version: 0.27
+Architecture: all
+Maintainer: Joshua Kahn <tom@termux.dev>
+Installed-Size: 4
+Depends: tree-sitter-c, tree-sitter-lua, tree-sitter-markdown, tree-sitter-query, tree-sitter-vimdoc, tree-sitter-vim
+Recommends: tree-sitter-bash, tree-sitter-css, tree-sitter-go, tree-sitter-html, tree-sitter-latex, tree-sitter-java, tree-sitter-javascript, tree-sitter-json, tree-sitter-python, tree-sitter-regex, tree-sitter-rust, tree-sitter-sql, tree-sitter-toml, tree-sitter-xml, tree-sitter-yaml
+Filename: pool/aarch64/tree-sitter-parsers_0.27_all.deb
+Size: 836
+MD5sum: 6f0e8c33dccf0e0ae99fe76c0333b3b8
+SHA1: 24f3ee4bef037f666b1ccea350cc9a357284e9a4
+SHA256: af7dd89e8651eeab731121c61fa9e3c481f4b648943c391486ea73990cae05fe
+Homepage: https://github.com/termux/termux-packages
+Description: A metapackage that provides commonly used treesitter parsers
+
+Package: tree-sitter-query
+Version: 0.8.0-3
+Architecture: aarch64
+Maintainer: Joshua Kahn <tom@termux.dev>
+Installed-Size: 112
+Filename: pool/aarch64/tree-sitter-query_0.8.0-3_aarch64.deb
+Size: 6440
+MD5sum: daaa76862e71df4fb31fc07475563f6d
+SHA1: 71e33878d235f54dcacd889b7f4ce81b88ed6a9c
+SHA256: 3f5f8299f00c9e469033083a4bf09150a936efa894a6dc5e0201c4adf8d460ea
+Homepage: https://github.com/tree-sitter-grammars/tree-sitter-query
+Description: TS query grammar for tree-sitter
+
+Package: tree-sitter-vim
+Version: 0.8.1-2
+Architecture: aarch64
+Maintainer: Joshua Kahn <tom@termux.dev>
+Installed-Size: 1320
+Filename: pool/aarch64/tree-sitter-vim_0.8.1-2_aarch64.deb
+Size: 111840
+MD5sum: ec89184910f3b23a615e21100d5756d7
+SHA1: e10350189c00bac1b64b312270e6cd7dccfa621b
+SHA256: 0a4c730dcd7e6708ba3a3aaa5aa7212ad2a589d3dba12b556f1d6a0804f5bcc9
+Homepage: https://github.com/tree-sitter-grammars/tree-sitter-vim
+Description: Vimscript grammar for tree-sitter
+
+Package: tree-sitter-vimdoc
+Version: 4.3.0
+Architecture: aarch64
+Maintainer: Joshua Kahn <tom@termux.dev>
+Installed-Size: 336
+Filename: pool/aarch64/tree-sitter-vimdoc_4.3.0_aarch64.deb
+Size: 24144
+MD5sum: 00b5a9b9a21895f82d663db8a64e6d89
+SHA1: f4668c8e3f9a6083ca0747afbf70452645888967
+SHA256: fd9f53435608b5ade757b5048f8f7ad011bc35444267f556cfa103a4543b3632
+Homepage: https://github.com/neovim/tree-sitter-vimdoc
+Description: Tree-sitter parser for Vim help files
+
+Package: ttf-dejavu
+Version: 2.37-8
+Architecture: all
+Maintainer: @termux
+Installed-Size: 10108
+Filename: pool/aarch64/ttf-dejavu_2.37-8_all.deb
+Size: 2460280
+MD5sum: 47ed89b6ece12ec7d2f7e90b5758f380
+SHA1: 8a8186cb76a00717f10731bc2e65a0801ba29de8
+SHA256: 7c1bfa457a209784f23191e4682ed9304e20682bdefb756e0c3c48cbb774d1d7
+Homepage: https://dejavu-fonts.github.io/
+Description: Font family based on the Bitstream Vera Fonts with a wider range of characters
+
+Package: utf8proc
+Version: 2.12.0
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 448
+Breaks: utf8proc-dev
+Replaces: utf8proc-dev
+Filename: pool/aarch64/utf8proc_2.12.0_aarch64.deb
+Size: 60156
+MD5sum: d8bef90affbf0d511ed5f6030006b8f8
+SHA1: 24c15dc726710f4359427989403353ad2bd8a79b
+SHA256: 2116f9afdeadf2c2726368daf57313d48341041f38ccd23cd7ba3d7af4338ca5
+Homepage: https://github.com/JuliaLang/utf8proc
+Description: Library for processing UTF-8 Unicode data
+
+Package: utf8proc-static
+Version: 2.12.0
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 380
+Depends: utf8proc (= 2.12.0)
+Filename: pool/aarch64/utf8proc-static_2.12.0_aarch64.deb
+Size: 49680
+MD5sum: 193cad7f80fb9a9612ea985c8e40d63a
+SHA1: b79523d2df9a796fe93d380490d4c42ec1f5b285
+SHA256: 2eb21dae9be59da056cd6400692022960706e78f42a786dd55b90a2b168928d3
+Homepage: https://github.com/JuliaLang/utf8proc
+Description: Static libraries for utf8proc
+
+Package: vim
+Version: 9.2.1500
+Architecture: aarch64
+Maintainer: Joshua Kahn <tom@termux.dev>
+Installed-Size: 35540
+Depends: libacl, libiconv, libpixman, libsodium, ncurses
+Recommends: diffutils, xxd
+Suggests: luajit, perl, python, ruby, tcl
+Conflicts: vim-gtk
+Breaks: vim-python, vim-runtime
+Replaces: vim-python, vim-runtime
+Provides: vim-python
+Filename: pool/aarch64/vim_9.2.1500_aarch64.deb
+Size: 6859824
+MD5sum: 487f1b60d64c5d1668495f8d017dbaca
+SHA1: 4acf1eaa27ba552138bf4da637994d6ae0c26de4
+SHA256: e3f10e16aae8897ace57357a81dfbd7572815eff77d6d1ce926307c6153e6f84
+Homepage: https://www.vim.org
+Description: Vi IMproved - enhanced vi editor
+
+Package: wget
+Version: 1.25.0-1
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 792
+Depends: libandroid-support, libiconv, libidn2, libuuid, openssl, pcre2, zlib
+Filename: pool/aarch64/wget_1.25.0-1_aarch64.deb
+Size: 282016
+MD5sum: 3be5ab9b7e33edadb5f22cb40ff56cfe
+SHA1: 823cacc96825eccc9e6599f31b1410087b9417df
+SHA256: ba44ffed63f4b9281b95ebada40246248b2dd8b2e207b08a46027fbb36fd920e
+Homepage: https://www.gnu.org/software/wget/
+Description: Commandline tool for retrieving files using HTTP, HTTPS and FTP
+
+Package: xcb-proto
+Version: 1.17.0-4
+Architecture: all
+Maintainer: @termux
+Installed-Size: 812
+Conflicts: xcbproto
+Replaces: xcbproto
+Filename: pool/aarch64/xcb-proto_1.17.0-4_all.deb
+Size: 78656
+MD5sum: a434e93fa56c98ca7b09b340b44fa5e1
+SHA1: b1ed5bb98b06b89762a528dc2ee9e50bb19cd60d
+SHA256: 58483c878c63b4cac2ac5d3ad0e15ccbd3df5f55a53207d81f9573ca0e60c7ee
+Homepage: https://xcb.freedesktop.org/
+Description: XML-XCB protocol descriptions
+
+Package: xorg-util-macros
+Version: 1.20.2
+Architecture: all
+Maintainer: @termux
+Installed-Size: 144
+Filename: pool/aarch64/xorg-util-macros_1.20.2_all.deb
+Size: 21980
+MD5sum: 06ac5dee0d176f829fef0591bae71a41
+SHA1: 4650d5300cb8fa55f7b0ee6d21df1597dd570c0c
+SHA256: 26631cd17479e02fae492cb6926a6111a59493a33c1e6dc5d1e9076e94917f64
+Homepage: https://xorg.freedesktop.org/
+Description: X.Org Autotools macros
+
+Package: xorgproto
+Version: 2026.1
+Architecture: all
+Maintainer: @termux
+Installed-Size: 2296
+Depends: xorg-util-macros
+Conflicts: x11-proto
+Replaces: x11-proto
+Filename: pool/aarch64/xorgproto_2026.1_all.deb
+Size: 249852
+MD5sum: c2a4c550a0bc679aef7c2b3150648b9b
+SHA1: cc60deb6ee505a304225e99b05962ec2d0d69655
+SHA256: 6cf4144d0e13a3894433dd5d1adb9bb16352cf48f4b69c21038eadeb72f705ef
+Homepage: https://xorg.freedesktop.org/
+Description: X.Org X11 Protocol headers
+
+Package: xtrans
+Version: 1.6.0
+Architecture: all
+Maintainer: @termux
+Installed-Size: 296
+Filename: pool/aarch64/xtrans_1.6.0_all.deb
+Size: 39888
+MD5sum: 753f674cc5c2e94c1e0c2657501e0659
+SHA1: d2edc5f3f70f1768de8e7afcb52db0e2e553db86
+SHA256: 3db2e4eecde0fbe1102f279dcf1a193a6bad6627947885b0433974b9f0cc1bb4
+Homepage: https://xorg.freedesktop.org/
+Description: X transport library
+
+Package: xxd
+Version: 9.2.1500
+Architecture: aarch64
+Maintainer: Joshua Kahn <tom@termux.dev>
+Installed-Size: 68
+Filename: pool/aarch64/xxd_9.2.1500_aarch64.deb
+Size: 13504
+MD5sum: f9e70f37781b3aec40c4baa16d577a04
+SHA1: 6098378a5d665108bac879600cac785cab61edf0
+SHA256: d6c2b3ad8acd0bb3ea656eec147d94e8662c059f1d981fe3521f7ea8a1d2b4e5
+Homepage: https://www.vim.org
+Description: Hexdump utility from vim
+
+Package: yq
+Version: 4.54.3
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 15348
+Replaces: xpup
+Filename: pool/aarch64/yq_4.54.3_aarch64.deb
+Size: 4201256
+MD5sum: b46963991c3421a55927f17d1e24811c
+SHA1: 697c564eb3d166a524587101362391316057e71b
+SHA256: 19cd50dabb6880dc7049dedc28ba2afb65d9526a3f1187f30b4b1b6662571b32
+Homepage: https://mikefarah.gitbook.io/yq/
+Description: A lightweight and portable command-line YAML, JSON and XML processor
+
+Package: zsh
+Version: 5.9.2-2
+Architecture: aarch64
+Maintainer: Joshua Kahn <tom@termux.dev>
+Installed-Size: 9124
+Depends: libandroid-support, libcap, ncurses, termux-tools, pcre2
+Recommends: command-not-found, zsh-completions
+Filename: pool/aarch64/zsh_5.9.2-2_aarch64.deb
+Size: 2016052
+MD5sum: ec5c8d4e5e9b88e07193e990333b6d9d
+SHA1: 319d06cbcf7d9ceced2fe7db8c20b5735b98f690
+SHA256: 02a8ac7b2cca726c4a6461c1e1b8c95f1dfe1eae3237c04a83b55e31e403d6ce
+Homepage: https://www.zsh.org
+Description: Shell with lots of features
+
+Package: glib
+Version: 2.90.2
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 20956
+Depends: libandroid-support, libffi, libiconv, pcre2, resolv-conf, zlib, python
+Breaks: glib-dev, glib-bin
+Replaces: glib-dev, glib-bin
+Filename: pool/aarch64/glib_2.90.2_aarch64.deb
+Size: 2574260
+MD5sum: ae86de84bf50dff6fcaf710721a81920
+SHA1: d1ec150739fdff4345441b12484d02965cef5b89
+SHA256: d7c6c6a39b75fe1db36f8cd9571f876ee58697add06734105bbac7947829cfff
+Homepage: https://developer.gnome.org/glib/
+Description: Library providing core building blocks for libraries and applications written in C
+
