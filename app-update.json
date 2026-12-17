@@ -2,9 +2,9 @@
   "schema": 1,
   "packageName": "com.fluxshell",
   "channel": "alpha",
-  "versionCode": 13,
-  "versionName": "0.1.0-alpha.4.3.1",
+  "versionCode": 14,
+  "versionName": "0.1.0-alpha.4.3.2",
   "size": 43003222,
-  "sha256": "2678189b1613c4b9ff1eec328f401b7b8d62bf8cba98b97120ed527a4311547d",
-  "notes": "Full UI redesign, navigation improvements, localized notifications and updater compatibility fixes."
+  "sha256": "c85c9e5fdd2b60ab0f7264c8beab3d4c4944b5e743868d460ba3981af1978d7d",
+  "notes": "Removed duplicate notification icons. Existing branding, localization and update compatibility preserved."
 }
