@@ -1,8 +1,10 @@
 {
+  "schema": 1,
+  "packageName": "com.fluxshell",
   "channel": "alpha",
-  "versionCode": 8,
-  "versionName": "0.1.0-alpha.3.5",
-  "size": 43005298,
-  "sha256": "3ebd1a35df163213d3581e0abc0670d4543bc2c9e3a001df4bf7dc9d9721dcff",
-  "notes": "Native tmux, SSH recovery, independent authentication, improved SFTP, large-file editor and updated interface. Experimental public alpha release."
+  "versionCode": 13,
+  "versionName": "0.1.0-alpha.4.3.1",
+  "size": 43003222,
+  "sha256": "2678189b1613c4b9ff1eec328f401b7b8d62bf8cba98b97120ed527a4311547d",
+  "notes": "Full UI redesign, navigation improvements, localized notifications and updater compatibility fixes."
 }
