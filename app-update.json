@@ -3,13 +3,13 @@
   "packageName": "com.fluxshell",
   "channel": "alpha",
   "available": true,
-  "versionCode": 29,
-  "versionName": "0.1.0-alpha.4.5.4",
+  "versionCode": 30,
+  "versionName": "0.1.0-alpha.4.5.5",
   "size": 43486622,
-  "sha256": "ac18768d109db64bf8500196e7c31cbf262db5b22579781e60e0e66030de8cc3",
-  "url": "https://github.com/FluxShell/fluxshell-releases/releases/download/v0.1.0-alpha.4.5.4/FluxShell-0.1.0-alpha.4.5.4-arm64.apk",
-  "releaseUrl": "https://github.com/FluxShell/fluxshell-releases/releases/tag/v0.1.0-alpha.4.5.4",
+  "sha256": "dbd6a09181a045471ec60a335b54773d7ad498e8bad8e78d14a2c44dc2bf4665",
+  "url": "https://github.com/FluxShell/fluxshell-releases/releases/download/v0.1.0-alpha.4.5.5/FluxShell-0.1.0-alpha.4.5.5-arm64.apk",
+  "releaseUrl": "https://github.com/FluxShell/fluxshell-releases/releases/tag/v0.1.0-alpha.4.5.5",
   "publishedAt": "2026-12-20",
   "prerelease": true,
-  "notes": "Исправлено: https_required при входе в Self-hosted Relay; URL Relay сохраняется перед входом, поддерживается нестандартный HTTPS-порт; пустой URL даёт relay_not_configured; смена URL сбрасывает старые Relay-credentials."
+  "notes": "Relay: обработка too_many_connections/auth_failed, автопереподключение при admin_disconnect, ожидание WSS hello до 12 с (устранён relay_offline). Включает исправления 4.5.4 (HTTPS-адрес Relay, нестандартный порт)."
 }
