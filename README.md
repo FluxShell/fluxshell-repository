@@ -41,3 +41,11 @@ Additional source materials: https://github.com/FluxShell/fluxshell-releases/rel
 218 DEB files; 216 stable APT entries; 2 pending entries.
 
 Source materials: https://github.com/FluxShell/fluxshell-releases/releases/tag/python-pip-26.3-1
+
+## Application update manifests (Unified FluxShell Alpha channel)
+
+- Android legacy/compatible endpoint: https://fluxshell.github.io/fluxshell-repository/app-update.json (channel `alpha`, `0.1.0-alpha.4.5.4`, versionCode 29)
+- Android channels: `app-update-alpha.json`, `app-update-stable.json` (stable has no release yet)
+- Windows channels: `desktop-update-alpha.json`, `desktop-update-stable.json` (stable has no release yet)
+- Channel index: `update-channels.json`; details: `UPDATE-MANIFESTS.md`
+- F-Droid builds disable in-app self-update; manifests contain no secrets and use only HTTPS GitHub Releases URLs.
