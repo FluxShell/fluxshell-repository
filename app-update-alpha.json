@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "packageName": "com.fluxshell",
+  "channel": "alpha",
+  "available": true,
+  "versionCode": 29,
+  "versionName": "0.1.0-alpha.4.5.4",
+  "size": 43486622,
+  "sha256": "ac18768d109db64bf8500196e7c31cbf262db5b22579781e60e0e66030de8cc3",
+  "url": "https://github.com/FluxShell/fluxshell-releases/releases/download/v0.1.0-alpha.4.5.4/FluxShell-0.1.0-alpha.4.5.4-arm64.apk",
+  "releaseUrl": "https://github.com/FluxShell/fluxshell-releases/releases/tag/v0.1.0-alpha.4.5.4",
+  "publishedAt": "2026-12-20",
+  "prerelease": true,
+  "notes": "Исправлено: https_required при входе в Self-hosted Relay; URL Relay сохраняется перед входом, поддерживается нестандартный HTTPS-порт; пустой URL даёт relay_not_configured; смена URL сбрасывает старые Relay-credentials."
+}
