@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "packageName": "com.fluxshell",
+  "channel": "stable",
+  "available": false,
+  "versionCode": 0,
+  "versionName": "0.0.0",
+  "size": 0,
+  "sha256": "",
+  "url": "",
+  "releaseUrl": "",
+  "notes": "Stable channel has no published release yet. Use the alpha channel or wait for a stable release."
+}
