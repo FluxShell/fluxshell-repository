@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "product": "FluxShell.Desktop",
+  "channel": "alpha",
+  "available": true,
+  "version": "0.1.0-alpha.8.4",
+  "url": "https://github.com/FluxShell/fluxshell-releases/releases/download/desktop-v0.1.0-alpha.8.4/FluxShell-0.1.0-alpha.8.4-Setup-x64.exe",
+  "releaseUrl": "https://github.com/FluxShell/fluxshell-releases/releases/tag/desktop-v0.1.0-alpha.8.4",
+  "sha256": "1e622bdda848d18223dba3c41444b12b8616354e939bf9f101d4bb4ecc8f253d",
+  "size": 47921629,
+  "publishedAt": "2026-12-20",
+  "notes": "Добавлена безопасная проверка обновлений (HTTPS-манифест, SHA-256, выбор канала Alpha/Stable, без автоматической установки); исправления Relay URL/Remote/Sync 2.0 из 8.3 и 8.2."
+}
