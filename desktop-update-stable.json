@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "product": "FluxShell.Desktop",
+  "channel": "stable",
+  "available": false,
+  "version": "",
+  "url": "",
+  "releaseUrl": "",
+  "sha256": "",
+  "size": 0,
+  "notes": "Stable channel has no published Windows release yet. Use the alpha channel or wait for a stable release."
+}
