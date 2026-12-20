@@ -3,13 +3,13 @@
   "packageName": "com.fluxshell",
   "channel": "alpha",
   "available": true,
-  "versionCode": 30,
-  "versionName": "0.1.0-alpha.4.5.5",
-  "size": 43486622,
-  "sha256": "dbd6a09181a045471ec60a335b54773d7ad498e8bad8e78d14a2c44dc2bf4665",
-  "url": "https://github.com/FluxShell/fluxshell-releases/releases/download/v0.1.0-alpha.4.5.5/FluxShell-0.1.0-alpha.4.5.5-arm64.apk",
-  "releaseUrl": "https://github.com/FluxShell/fluxshell-releases/releases/tag/v0.1.0-alpha.4.5.5",
+  "versionCode": 31,
+  "versionName": "0.1.0-alpha.4.5.6",
+  "size": 43494814,
+  "sha256": "144a1e155ee18f34f1a51c9a9720a6995f79aeb94f9ac9f73f0bbf1fcb1b2e27",
+  "url": "https://github.com/FluxShell/fluxshell-releases/releases/download/v0.1.0-alpha.4.5.6/FluxShell-0.1.0-alpha.4.5.6-arm64.apk",
+  "releaseUrl": "https://github.com/FluxShell/fluxshell-releases/releases/tag/v0.1.0-alpha.4.5.6",
   "publishedAt": "2026-12-20",
   "prerelease": true,
-  "notes": "Relay: обработка too_many_connections/auth_failed, автопереподключение при admin_disconnect, ожидание WSS hello до 12 с (устранён relay_offline). Включает исправления 4.5.4 (HTTPS-адрес Relay, нестандартный порт)."
+  "notes": "Graphite Emerald UI/UX 2.0: единый FluxDialog для внутренних диалогов, форма Relay с отдельными входом/регистрацией/MFA и показом пароля, адаптивные кнопки и подписи полей. Включает исправления Relay 4.5.5."
 }

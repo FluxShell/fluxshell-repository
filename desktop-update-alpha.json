@@ -3,11 +3,11 @@
   "product": "FluxShell.Desktop",
   "channel": "alpha",
   "available": true,
-  "version": "0.1.0-alpha.8.7",
-  "url": "https://github.com/FluxShell/fluxshell-releases/releases/download/desktop-v0.1.0-alpha.8.7/FluxShell-0.1.0-alpha.8.7-Setup-x64.exe",
-  "releaseUrl": "https://github.com/FluxShell/fluxshell-releases/releases/tag/desktop-v0.1.0-alpha.8.7",
-  "sha256": "b320aa4bf8b11ab5ae2e0306376aee4542509aa1b4849e5be0f5e93bad91000f",
-  "size": 47920439,
+  "version": "0.1.0-alpha.8.8",
+  "url": "https://github.com/FluxShell/fluxshell-releases/releases/download/desktop-v0.1.0-alpha.8.8/FluxShell-0.1.0-alpha.8.8-Setup-x64.exe",
+  "releaseUrl": "https://github.com/FluxShell/fluxshell-releases/releases/tag/desktop-v0.1.0-alpha.8.8",
+  "sha256": "4068b74b2f651cff30d11fca62e8371809cc5877e63ef4fe393323d5ff31e6f4",
+  "size": 47924079,
   "publishedAt": "2026-12-20",
-  "notes": "Исправлено создание нового SSH-профиля (ошибка проверки ProxyJump), Relay too_many_connections/admin_disconnect/ожидание hello, безопасные обновления Alpha/Stable."
+  "notes": "Graphite Emerald UI/UX 2.0: компактные кнопки/поля/карточки, адаптивные экраны 1024×768–1920×1080, обновлённая форма Relay (вход/регистрация/MFA, показ пароля), подписи и копирование отпечатка в привязке устройств, показ паролей в профиле SSH."
 }
