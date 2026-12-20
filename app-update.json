@@ -3,13 +3,13 @@
   "packageName": "com.fluxshell",
   "channel": "alpha",
   "available": true,
-  "versionCode": 31,
-  "versionName": "0.1.0-alpha.4.5.6",
-  "size": 43494814,
-  "sha256": "144a1e155ee18f34f1a51c9a9720a6995f79aeb94f9ac9f73f0bbf1fcb1b2e27",
-  "url": "https://github.com/FluxShell/fluxshell-releases/releases/download/v0.1.0-alpha.4.5.6/FluxShell-0.1.0-alpha.4.5.6-arm64.apk",
-  "releaseUrl": "https://github.com/FluxShell/fluxshell-releases/releases/tag/v0.1.0-alpha.4.5.6",
-  "publishedAt": "2026-12-20",
+  "versionCode": 32,
+  "versionName": "0.1.0-alpha.4.5.7",
+  "size": 43498910,
+  "sha256": "0d8534d6c565dba89d672dfe94b8c14480c69afb31f6d7f472cb2120e1c45880",
+  "url": "https://github.com/FluxShell/fluxshell-releases/releases/download/v0.1.0-alpha.4.5.7/FluxShell-0.1.0-alpha.4.5.7-arm64.apk",
+  "releaseUrl": "https://github.com/FluxShell/fluxshell-releases/releases/tag/v0.1.0-alpha.4.5.7",
+  "publishedAt": "2026-12-21",
   "prerelease": true,
-  "notes": "Graphite Emerald UI/UX 2.0: единый FluxDialog для внутренних диалогов, форма Relay с отдельными входом/регистрацией/MFA и показом пароля, адаптивные кнопки и подписи полей. Включает исправления Relay 4.5.5."
+  "notes": "UI/UX 2.1: исправлены невидимые кнопки (одинаковый цвет текста и фона), компактные карточки/панели/вкладки, фирменные поля и спиннеры в FluxDialog, диалог ED25519, диагностика Docker/Podman/tmux без автоматической установки. Проверены тёмная и светлая темы."
 }
