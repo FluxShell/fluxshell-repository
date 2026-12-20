@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "updatedAt": "2026-12-20",
+  "baseUrl": "https://fluxshell.github.io/fluxshell-repository/",
+  "channels": {
+    "stable": {
+      "prerelease": false,
+      "status": "not_released"
+    },
+    "alpha": {
+      "prerelease": true,
+      "status": "active"
+    }
+  },
+  "android": {
+    "packageName": "com.fluxshell",
+    "current": "alpha",
+    "legacy": "app-update.json",
+    "manifests": {
+      "alpha": "app-update-alpha.json",
+      "stable": "app-update-stable.json"
+    },
+    "fDroidIgnoresUpdates": true
+  },
+  "desktop": {
+    "product": "FluxShell.Desktop",
+    "current": "alpha",
+    "manifests": {
+      "alpha": "desktop-update-alpha.json",
+      "stable": "desktop-update-stable.json"
+    }
+  }
+}
